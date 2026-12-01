@@ -8,7 +8,7 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.0.0.jar",
+      "path": "mods/funkfrontier-1.99.263.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
       "sha1": "5c802bfd5c716aca99fc315d0a1fded08bd59baf",
       "size": 27457525,
@@ -3008,6 +3008,7 @@
     "mods/LumyREI-1.1.3.jar",
     "mods/pokeblocks-1.4.0-1.21.1.jar",
     "mods/ParCool-1.21.1-4.0.2.0.jar",
-    "config/parcool-server.toml"
+    "config/parcool-server.toml",
+    "mods/funkfrontier-1.0.0.jar"
   ]
 }
