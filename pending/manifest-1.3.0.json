@@ -10,16 +10,16 @@
     {
       "path": "mods/funkfrontier-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "76102681aac55b374d4d0c5220f30bba01f0989a",
-      "size": 26790437,
+      "sha1": "5c802bfd5c716aca99fc315d0a1fded08bd59baf",
+      "size": 27457525,
       "mode": "replace",
       "side": "both"
     },
     {
       "path": "datapacks/Funk Zone DP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/datapacks--funk-zone-dp.zip",
-      "sha1": "70ad1183b22670e5e2fa3e1e1a8c1f7100420fe8",
-      "size": 10349497,
+      "sha1": "0fd33702f031c7e60c46fe5a4f7f814f58550c2f",
+      "size": 10350219,
       "mode": "replace",
       "side": "both"
     },
@@ -2902,6 +2902,14 @@
       "size": 632,
       "mode": "replace",
       "side": "server"
+    },
+    {
+      "path": "mods/SignBuilder-1.21.1-neoforge-1.5.2.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--SignBuilder-1.21.1-neoforge-1.5.2.jar",
+      "sha1": "6db9d957d6d100ddb6df80b2b479683207d44dc6",
+      "size": 1750497,
+      "mode": "replace",
+      "side": "both"
     }
   ],
   "remove": [
