@@ -8,10 +8,18 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.263.jar",
+      "path": "mods/funkupdater-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkupdater-1.0.0.jar",
+      "sha1": "b145aa85c76b64bfa70f951685218dae28c8da37",
+      "size": 29858,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/funkfrontier-1.99.264.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "5c802bfd5c716aca99fc315d0a1fded08bd59baf",
-      "size": 27457525,
+      "sha1": "4f746d1288665e2dfda92ac6c3bded9fa7bf83a7",
+      "size": 27457714,
       "mode": "replace",
       "side": "both"
     },
@@ -3009,6 +3017,7 @@
     "mods/pokeblocks-1.4.0-1.21.1.jar",
     "mods/ParCool-1.21.1-4.0.2.0.jar",
     "config/parcool-server.toml",
-    "mods/funkfrontier-1.0.0.jar"
+    "mods/funkfrontier-1.0.0.jar",
+    "mods/funkfrontier-1.99.263.jar"
   ]
 }
