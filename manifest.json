@@ -2918,6 +2918,14 @@
       "size": 1750497,
       "mode": "replace",
       "side": "both"
+    },
+    {
+      "path": "mods/funkbrawl-0.17.1.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkbrawl-0.17.1.jar",
+      "sha1": "0c37d173670fc1649af67e7ccd6809583fb78d1b",
+      "size": 1579092,
+      "mode": "replace",
+      "side": "both"
     }
   ],
   "remove": [
