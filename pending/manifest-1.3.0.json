@@ -2920,10 +2920,10 @@
       "side": "both"
     },
     {
-      "path": "mods/funkbrawl-0.17.1.jar",
-      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkbrawl-0.17.1.jar",
-      "sha1": "0c37d173670fc1649af67e7ccd6809583fb78d1b",
-      "size": 1579092,
+      "path": "mods/funkbrawl-0.17.2.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkbrawl-0.17.2.jar",
+      "sha1": "23563e35cc1ce2abe6e5ac4c6de49be2ccec88b7",
+      "size": 1578957,
       "mode": "replace",
       "side": "both"
     }
@@ -3027,6 +3027,7 @@
     "config/parcool-server.toml",
     "mods/funkfrontier-1.0.0.jar",
     "mods/funkfrontier-1.99.263.jar",
-    "mods/funkfrontier-1.99.264.jar"
+    "mods/funkfrontier-1.99.264.jar",
+    "mods/funkbrawl-0.17.1.jar"
   ]
 }
