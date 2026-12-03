@@ -16,10 +16,18 @@
       "side": "both"
     },
     {
-      "path": "mods/funkfrontier-1.99.269.jar",
+      "path": "mods/funkfrontier-1.99.270.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "6d61637a263a3375a8dd61aa78c06aaea7c3979f",
-      "size": 27537171,
+      "sha1": "f9ccbcf88e7e83939e089021b0cf6888a84df78d",
+      "size": 27537022,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/funkblueprints-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkblueprints-1.0.1.jar",
+      "sha1": "4e180c3103ae33381c824ad51b517e76ca8ed5e8",
+      "size": 134113,
       "mode": "replace",
       "side": "both"
     },
@@ -3034,6 +3042,8 @@
     "mods/funkfrontier-1.99.266.jar",
     "mods/funkbrawl-0.17.3.jar",
     "mods/funkbrawl-0.18.3.jar",
-    "mods/funkfrontier-1.99.268.jar"
+    "mods/funkfrontier-1.99.268.jar",
+    "mods/funkfrontier-1.99.269.jar",
+    "mods/funkblueprints-1.0.0.jar"
   ]
 }
