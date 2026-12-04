@@ -16,18 +16,18 @@
       "side": "both"
     },
     {
-      "path": "mods/funkfrontier-1.99.270.jar",
+      "path": "mods/funkfrontier-1.99.271.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "f9ccbcf88e7e83939e089021b0cf6888a84df78d",
-      "size": 27537022,
+      "sha1": "487f510d72d7c471078ed7627015e9fdba82ef25",
+      "size": 27536941,
       "mode": "replace",
       "side": "both"
     },
     {
-      "path": "mods/funkblueprints-1.0.1.jar",
-      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkblueprints-1.0.1.jar",
-      "sha1": "4e180c3103ae33381c824ad51b517e76ca8ed5e8",
-      "size": 134113,
+      "path": "mods/funkblueprints-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkblueprints-1.1.0.jar",
+      "sha1": "6c5380bbc5e4e7481ff55043f28b32553b080ed2",
+      "size": 153702,
       "mode": "replace",
       "side": "both"
     },
@@ -3044,6 +3044,8 @@
     "mods/funkbrawl-0.18.3.jar",
     "mods/funkfrontier-1.99.268.jar",
     "mods/funkfrontier-1.99.269.jar",
-    "mods/funkblueprints-1.0.0.jar"
+    "mods/funkblueprints-1.0.0.jar",
+    "mods/funkfrontier-1.99.270.jar",
+    "mods/funkblueprints-1.0.1.jar"
   ]
 }
