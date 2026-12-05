@@ -16,12 +16,28 @@
       "side": "both"
     },
     {
-      "path": "mods/funkfrontier-1.99.275.jar",
+      "path": "mods/funkfrontier-1.99.276.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "0be4f21a2f8a4b216267a81441725c979851ff71",
-      "size": 27676534,
+      "sha1": "dcd92a81cfa69d3c759d3d7bebe634e235d70e18",
+      "size": 27679093,
       "mode": "replace",
       "side": "both"
+    },
+    {
+      "path": "mods/funk_hushwood-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funk_hushwood-1.0.0.jar",
+      "sha1": "490d702f9bab4427dc12151a459b6d117de712d1",
+      "size": 245340,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "resourcepacks/Funk Commons Shopkeepers RP.zip",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-commons-shopkeepers-rp.zip",
+      "sha1": "8dd5053873640ac9c2bbdaa17a4b74a6d9809e5e",
+      "size": 51711,
+      "mode": "replace",
+      "side": "client"
     },
     {
       "path": "mods/funkblueprints-1.1.0.jar",
@@ -3050,6 +3066,7 @@
     "mods/funkfrontier-1.99.271.jar",
     "mods/funkfrontier-1.99.272.jar",
     "mods/funkfrontier-1.99.273.jar",
-    "mods/funkfrontier-1.99.274.jar"
+    "mods/funkfrontier-1.99.274.jar",
+    "mods/funkfrontier-1.99.275.jar"
   ]
 }
