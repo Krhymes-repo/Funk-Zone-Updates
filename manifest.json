@@ -16,10 +16,26 @@
       "side": "both"
     },
     {
-      "path": "mods/funkfrontier-1.99.276.jar",
+      "path": "mods/funkfrontier-1.99.277.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "dcd92a81cfa69d3c759d3d7bebe634e235d70e18",
-      "size": 27679093,
+      "sha1": "2cd87d09e9c23397d4f6d79acf56bbdf1c4c18dd",
+      "size": 27680012,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/malum-1.21.1-1.8.2.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--malum-1.21.1-1.8.2.jar",
+      "sha1": "7bea3f874f186a17ad3e271df145c179e81c2a1d",
+      "size": 33585331,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/lodestone-1.21.1-1.8.2.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--lodestone-1.21.1-1.8.2.jar",
+      "sha1": "d1f7c638fac5192e01b1873f27e694a3c262ad11",
+      "size": 818829,
       "mode": "replace",
       "side": "both"
     },
@@ -3067,6 +3083,7 @@
     "mods/funkfrontier-1.99.272.jar",
     "mods/funkfrontier-1.99.273.jar",
     "mods/funkfrontier-1.99.274.jar",
-    "mods/funkfrontier-1.99.275.jar"
+    "mods/funkfrontier-1.99.275.jar",
+    "mods/funkfrontier-1.99.276.jar"
   ]
 }
