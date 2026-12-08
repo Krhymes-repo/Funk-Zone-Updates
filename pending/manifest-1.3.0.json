@@ -8,18 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkupdater-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkupdater-1.0.0.jar",
-      "sha1": "b145aa85c76b64bfa70f951685218dae28c8da37",
-      "size": 29858,
-      "mode": "replace",
-      "side": "both"
-    },
-    {
-      "path": "mods/funkfrontier-1.99.278.jar",
+      "path": "mods/funkfrontier-1.99.280.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "9e3e3e8a6b236f9402e3313892719c147d35a528",
-      "size": 27680212,
+      "sha1": "d8508d0d217d41c45e5740a74b52f78993e1b235",
+      "size": 26611243,
       "mode": "replace",
       "side": "both"
     },
@@ -50,8 +42,8 @@
     {
       "path": "resourcepacks/Funk Commons Shopkeepers RP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-commons-shopkeepers-rp.zip",
-      "sha1": "8dd5053873640ac9c2bbdaa17a4b74a6d9809e5e",
-      "size": 51711,
+      "sha1": "e07967a241d03257318287ec4b3c59266f49bea1",
+      "size": 55320,
       "mode": "replace",
       "side": "client"
     },
@@ -66,8 +58,8 @@
     {
       "path": "datapacks/Funk Zone DP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/datapacks--funk-zone-dp.zip",
-      "sha1": "0fd33702f031c7e60c46fe5a4f7f814f58550c2f",
-      "size": 10350219,
+      "sha1": "c6d0a15a010ac9597f2f56d4cc47fd5716fe7a71",
+      "size": 6142370,
       "mode": "replace",
       "side": "both"
     },
@@ -2966,6 +2958,214 @@
       "size": 1585128,
       "mode": "replace",
       "side": "both"
+    },
+    {
+      "path": "mods/GatewaysToEternity-1.21.1-5.1.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--GatewaysToEternity-1.21.1-5.1.0.jar",
+      "sha1": "f91a593378209f527fe81e731ca60fe8f8da2319",
+      "size": 646451,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+      "sha1": "48bea606f6e3f10e2100349de2c6c65c76c20786",
+      "size": 2361701,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--PlayerAnimationLibNeoforge-1.1.6-mc.1.21.1.jar",
+      "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
+      "size": 1156673,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/SkyVillages-1.0.6-1.21.x-neoforge-release.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--SkyVillages-1.0.6-1.21.x-neoforge-release.jar",
+      "sha1": "645eb49d4019e5550afd4055f380c26edd126611",
+      "size": 246630,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
+      "sha1": "2f378b6569ce216126eec41dde35b4eaa8122e52",
+      "size": 3540813,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/antarchy-2.5.2-1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--antarchy-2.5.2-1.21.1-neoforge.jar",
+      "sha1": "68f0ab4a3e8c8d51a8f0454bc671309a4684b0fd",
+      "size": 72369906,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/anthology-1.0.10-1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--anthology-1.0.10-1.21.1-neoforge.jar",
+      "sha1": "20ba29f4b29a7ef081c40fa8e627ebf42db2dd25",
+      "size": 518754,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/antos-neoforge-1.21.1-1.7.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--antos-neoforge-1.21.1-1.7.0.jar",
+      "sha1": "aa6ed85f888d47bb61212af439ab707065a4e9ed",
+      "size": 3043671,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/awakened-1.25.8-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--awakened-1.25.8-1.21.1.jar",
+      "sha1": "3c8784c1d4715aa744ce87b0cba84ef48f3ccabc",
+      "size": 10291386,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/darkerdepths-2.1.6.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--darkerdepths-2.1.6.jar",
+      "sha1": "748a1c3694df35ae8373dc293725e3aff13e9831",
+      "size": 2118195,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/fieldguide-1.27.2-1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--fieldguide-1.27.2-1.21.1-neoforge.jar",
+      "sha1": "8d768ee77d2954d3231de040f66df63f08e69b70",
+      "size": 1343943,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/forbidden_arcanus-1.21.1-2.6.2.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--forbidden_arcanus-1.21.1-2.6.2.jar",
+      "sha1": "7abec512fc48cf996f54444a0af6f740ef209856",
+      "size": 3408442,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/funkfixes-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfixes-1.0.0.jar",
+      "sha1": "20417c7ffcb536d1a3d169ce0408f102f8d297e6",
+      "size": 2803,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/infinity-2.7.3+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--infinity-2.7.3-1.21.1-neoforge.jar",
+      "sha1": "89b6db656a7a46c75cdc5f7f16dc5ddb9369656d",
+      "size": 8026783,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/inventorypets-2.2.9.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--inventorypets-2.2.9.jar",
+      "sha1": "d84742d55270f37e8e5ac51aefdaba30872b5e6c",
+      "size": 7768246,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/sizeable_foliage-neoforge-1.21.1-1.4.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--sizeable_foliage-neoforge-1.21.1-1.4.0.jar",
+      "sha1": "31726f917fd25a99bd30d1bd7625aab65d42e58b",
+      "size": 209351,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/the_awakening_glycokenisis-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--the_awakening_glycokenisis-1.0.1.jar",
+      "sha1": "bd5360760a478b50e6e5dc34938dcb1f74bb7d97",
+      "size": 89373,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/the_beyond-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--the_beyond-1.0.2.jar",
+      "sha1": "7607410d4eff1df05f1754dbb425ed73633b3b61",
+      "size": 13900557,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/tombstone-neoforge-1.21.1-9.5.6.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--tombstone-neoforge-1.21.1-9.5.6.jar",
+      "sha1": "d830d16caa20b0d23a44ed6b1d339bc22afc2460",
+      "size": 2520705,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/valhelsia_core-neoforge-1.21.1-1.1.6.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--valhelsia_core-neoforge-1.21.1-1.1.6.jar",
+      "sha1": "c2c2f5fbd7d8b7b1156f9aec6753474d33a5255a",
+      "size": 180813,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/vista-1.21.1-6.0.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--vista-1.21.1-6.0.3-neoforge.jar",
+      "sha1": "9578f8d7f96d284c43a944bac3c75b29a576a033",
+      "size": 5939791,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/funkupdater-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkupdater-1.1.0.jar",
+      "sha1": "be1860ed064cba6e0876868a4ff4ec5f6dd5b133",
+      "size": 36867,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/punchy-3.2b-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--punchy-3.2b-neoforge-1.21.1.jar",
+      "sha1": "a334fcb563a4a6a283305669ba5c9e8fbc7f6764",
+      "size": 4523878,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "mods/waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+      "sha1": "74cc771afb94cb14009f51a6d172f8620bcbf591",
+      "size": 1773645,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "mods/immersiveoverlays-1.8.7-1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--immersiveoverlays-1.8.7-1.21.1-neoforge.jar",
+      "sha1": "eca9c1c69c88d4801d733c61782c871926c7fda5",
+      "size": 691665,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "mods/item_descriptions-2.8.0+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--item_descriptions-2.8.0-1.21.1-neoforge.jar",
+      "sha1": "fd8df1a7398539d66ecbcf406d22b8408d2d4808",
+      "size": 579297,
+      "mode": "replace",
+      "side": "client"
     }
   ],
   "remove": [
@@ -3086,6 +3286,9 @@
     "mods/funkfrontier-1.99.275.jar",
     "mods/funkfrontier-1.99.276.jar",
     "mods/funkfrontier-1.99.277.jar",
-    "mods/funkfits-1.0.1.jar"
+    "mods/funkfits-1.0.1.jar",
+    "mods/funkfrontier-1.99.278.jar",
+    "mods/funkfrontier-1.99.279.jar",
+    "mods/funkupdater-1.0.0.jar"
   ]
 }
