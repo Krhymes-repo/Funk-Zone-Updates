@@ -3166,6 +3166,22 @@
       "size": 579297,
       "mode": "replace",
       "side": "client"
+    },
+    {
+      "path": "mods/iris_bonk-1.21.1-0.1.5-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--iris_bonk-1.21.1-0.1.5-neoforge.jar",
+      "sha1": "d0f5ed6b74ba54d4bb509ea6901fd8f40010b330",
+      "size": 82414,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "mods/veil_bonk-1.21.1-0.3.2-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--veil_bonk-1.21.1-0.3.2-neoforge.jar",
+      "sha1": "d8d2cdb0906f7b14e15e6e4dc7a51f8d55cd9471",
+      "size": 194810,
+      "mode": "replace",
+      "side": "client"
     }
   ],
   "remove": [
