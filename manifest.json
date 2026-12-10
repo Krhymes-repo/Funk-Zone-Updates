@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.286.jar",
+      "path": "mods/funkfrontier-1.99.287.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "ffee3e8772a6e8360aea82174759e1078b52dee9",
-      "size": 26658370,
+      "sha1": "e1aa0a1f5c89fc14c4a3c159601e800dc940329d",
+      "size": 26664768,
       "mode": "replace",
       "side": "both"
     },
@@ -3311,6 +3311,7 @@
     "mods/funkfrontier-1.99.282.jar",
     "mods/funkfrontier-1.99.283.jar",
     "mods/funkfrontier-1.99.284.jar",
-    "mods/funkfrontier-1.99.285.jar"
+    "mods/funkfrontier-1.99.285.jar",
+    "mods/funkfrontier-1.99.286.jar"
   ]
 }
