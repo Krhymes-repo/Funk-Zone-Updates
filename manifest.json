@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.290.jar",
+      "path": "mods/funkfrontier-1.99.291.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "26dd9ec3cc8dc76cce9183d738a5146c75380860",
-      "size": 26687466,
+      "sha1": "d440a89651513f84edbceb9e853ed18e87b1ed95",
+      "size": 26701354,
       "mode": "replace",
       "side": "both"
     },
@@ -2184,10 +2184,10 @@
       "side": "both"
     },
     {
-      "path": "mods/let_it_walk-0.1.5.jar",
-      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--let_it_walk-0.1.5.jar",
-      "sha1": "2c780a37abc3252e7f03440244aad0ddb3ac90f2",
-      "size": 730661,
+      "path": "mods/let_it_walk-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--let_it_walk-1.0.0.jar",
+      "sha1": "dd12570531aa60466067c677ae0da29bb7200ca5",
+      "size": 1177338,
       "mode": "replace",
       "side": "both"
     },
@@ -3182,6 +3182,22 @@
       "size": 194810,
       "mode": "replace",
       "side": "client"
+    },
+    {
+      "path": "mods/FallingTree-1.21.1-1.21.1.11.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--FallingTree-1.21.1-1.21.1.11.jar",
+      "sha1": "626e7ec3a979dcc15d8e65c53207572c41c1b255",
+      "size": 496356,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/dashpanels-2.1+neoforge1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--dashpanels-2.1-neoforge1.21.1.jar",
+      "sha1": "2d8b1f07b0ef3f24610324ec3e594edf356b8f36",
+      "size": 891155,
+      "mode": "replace",
+      "side": "both"
     }
   ],
   "remove": [
@@ -3315,6 +3331,8 @@
     "mods/funkfrontier-1.99.286.jar",
     "mods/funkfrontier-1.99.287.jar",
     "mods/funkfrontier-1.99.288.jar",
-    "mods/funkfrontier-1.99.289.jar"
+    "mods/funkfrontier-1.99.289.jar",
+    "mods/funkfrontier-1.99.290.jar",
+    "mods/let_it_walk-0.1.5.jar"
   ]
 }
