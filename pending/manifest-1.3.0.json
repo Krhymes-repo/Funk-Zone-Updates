@@ -3198,6 +3198,14 @@
       "size": 891155,
       "mode": "replace",
       "side": "both"
+    },
+    {
+      "path": "mods/drillgauntlets-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--drillgauntlets-1.0.0.jar",
+      "sha1": "7ca7f49772a5b82b41db7ab02de60cd9cc37e0b3",
+      "size": 176765,
+      "mode": "replace",
+      "side": "both"
     }
   ],
   "remove": [
