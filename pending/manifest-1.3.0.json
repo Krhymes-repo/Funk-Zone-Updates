@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.291.jar",
+      "path": "mods/funkfrontier-1.99.292.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "d440a89651513f84edbceb9e853ed18e87b1ed95",
-      "size": 26701354,
+      "sha1": "33e605d3b3fcbb0a92094546742e5fa42aa325f7",
+      "size": 26620728,
       "mode": "replace",
       "side": "both"
     },
@@ -3206,6 +3206,14 @@
       "size": 174532,
       "mode": "replace",
       "side": "both"
+    },
+    {
+      "path": "mods/funkbuild-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkbuild-1.0.0.jar",
+      "sha1": "4dedd3ee5af2ae4cc9dc853486b1dafe984a631f",
+      "size": 125310,
+      "mode": "replace",
+      "side": "both"
     }
   ],
   "remove": [
@@ -3343,6 +3351,7 @@
     "mods/funkfrontier-1.99.290.jar",
     "mods/let_it_walk-0.1.5.jar",
     "mods/drillgauntlets-1.0.0.jar",
-    "mods/drillgauntlets-1.0.1.jar"
+    "mods/drillgauntlets-1.0.1.jar",
+    "mods/funkfrontier-1.99.291.jar"
   ]
 }
