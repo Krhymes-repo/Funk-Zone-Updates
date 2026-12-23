@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.292.jar",
+      "path": "mods/funkfrontier-1.99.299.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "33e605d3b3fcbb0a92094546742e5fa42aa325f7",
-      "size": 26620728,
+      "sha1": "868291eb30236160c2327c8002a8902911c3b95a",
+      "size": 27016200,
       "mode": "replace",
       "side": "both"
     },
@@ -3214,6 +3214,30 @@
       "size": 133487,
       "mode": "replace",
       "side": "both"
+    },
+    {
+      "path": "resourcepacks/Funk Creatures RP.zip",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-creatures-rp.zip",
+      "sha1": "030ec1b4c6870bd43fd70eb66a448bf1e4074f2d",
+      "size": 3076560,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "resourcepacks/Funk Fakemon Minimap Icons.zip",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-fakemon-minimap-icons.zip",
+      "sha1": "fb7bec7cbe06003943bdd7f33e4e595e9d69b743",
+      "size": 578145,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "resourcepacks/Funk Region Towns RP.zip",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-region-towns-rp.zip",
+      "sha1": "0d9bb29ebb9bd232799059efecb5d13b1f9c8a8f",
+      "size": 348202,
+      "mode": "replace",
+      "side": "client"
     }
   ],
   "remove": [
@@ -3353,6 +3377,7 @@
     "mods/drillgauntlets-1.0.0.jar",
     "mods/drillgauntlets-1.0.1.jar",
     "mods/funkfrontier-1.99.291.jar",
-    "mods/funkbuild-1.0.0.jar"
+    "mods/funkbuild-1.0.0.jar",
+    "mods/funkfrontier-1.99.292.jar"
   ]
 }
