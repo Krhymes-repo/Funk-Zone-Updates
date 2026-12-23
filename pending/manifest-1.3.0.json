@@ -3234,8 +3234,8 @@
     {
       "path": "resourcepacks/Funk Region Towns RP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-region-towns-rp.zip",
-      "sha1": "0d9bb29ebb9bd232799059efecb5d13b1f9c8a8f",
-      "size": 348202,
+      "sha1": "27f49c67127d4513bebbe7ec2c29ebbdf77a8fbe",
+      "size": 397304,
       "mode": "replace",
       "side": "client"
     }
