@@ -58,8 +58,8 @@
     {
       "path": "datapacks/Funk Zone DP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/datapacks--funk-zone-dp.zip",
-      "sha1": "58b72f98b1c279992474f395767f6d0ebd5fddf6",
-      "size": 6100907,
+      "sha1": "1754974c4e203fbd8bf17feb711449093759d0d5",
+      "size": 6099874,
       "mode": "replace",
       "side": "both"
     },
@@ -984,14 +984,6 @@
       "side": "both"
     },
     {
-      "path": "mods/rustlingspots-neoforge-6.0.jar",
-      "url": "https://edge.forgecdn.net/files/9328/959/rustlingspots-neoforge-6.0.jar",
-      "sha1": "28a06801bf997d02de0e60ae1463c4b8a17af4bd",
-      "size": 823340,
-      "mode": "replace",
-      "side": "both"
-    },
-    {
       "path": "mods/SafePastures(Neoforge)-1.1.2+1.21.1.jar",
       "url": "https://edge.forgecdn.net/files/8875/650/SafePastures(Neoforge)-1.1.2%2b1.21.1.jar",
       "sha1": "f43dd4b100e3cfd67de800028944db02d6e32576",
@@ -1076,14 +1068,6 @@
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--waystones-neoforge-1.21.1-21.1.47.jar",
       "sha1": "51c3390c2555416979905f9d1b05ebc1a4de29c8",
       "size": 1254420,
-      "mode": "replace",
-      "side": "both"
-    },
-    {
-      "path": "mods/whosthatpokemon-neoforge-1.1.2.jar",
-      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--whosthatpokemon-neoforge-1.1.2.jar",
-      "sha1": "c666df04683061980abf368dd3ccbfbc007746a8",
-      "size": 297653,
       "mode": "replace",
       "side": "both"
     },
@@ -3218,8 +3202,8 @@
     {
       "path": "resourcepacks/Funk Creatures RP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-creatures-rp.zip",
-      "sha1": "030ec1b4c6870bd43fd70eb66a448bf1e4074f2d",
-      "size": 3076560,
+      "sha1": "44c9fb01e46dfda5b8e6ad3a2a4555fecffc3b95",
+      "size": 3077411,
       "mode": "replace",
       "side": "client"
     },
@@ -3381,6 +3365,10 @@
     "mods/funkfrontier-1.99.292.jar",
     "mods/funkfrontier-1.99.299.jar",
     "mods/funkfrontier-1.99.300.jar",
-    "mods/funkfrontier-1.99.301.jar"
+    "mods/funkfrontier-1.99.301.jar",
+    "mods/rustlingspots-neoforge-6.0.jar",
+    "mods/whosthatpokemon-neoforge-1.1.2.jar",
+    "config/infinity/modular/rustlingspots/particles.json",
+    "config/infinity/modular/rustlingspots/sounds.json"
   ]
 }
