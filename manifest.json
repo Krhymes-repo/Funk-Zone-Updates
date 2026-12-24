@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.301.jar",
+      "path": "mods/funkfrontier-1.99.302.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "2e885fbf94e341b6e8ae4125a359006d1e578c8f",
-      "size": 27044003,
+      "sha1": "2b9f9ac90d49193c7d951abda3397d31a1c2ac02",
+      "size": 27081612,
       "mode": "replace",
       "side": "both"
     },
@@ -3234,8 +3234,8 @@
     {
       "path": "resourcepacks/Funk Region Towns RP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-region-towns-rp.zip",
-      "sha1": "27f49c67127d4513bebbe7ec2c29ebbdf77a8fbe",
-      "size": 397304,
+      "sha1": "0ec8d372c26323d9271c05f2695ef365d9c1ed9f",
+      "size": 416687,
       "mode": "replace",
       "side": "client"
     }
@@ -3380,6 +3380,7 @@
     "mods/funkbuild-1.0.0.jar",
     "mods/funkfrontier-1.99.292.jar",
     "mods/funkfrontier-1.99.299.jar",
-    "mods/funkfrontier-1.99.300.jar"
+    "mods/funkfrontier-1.99.300.jar",
+    "mods/funkfrontier-1.99.301.jar"
   ]
 }
