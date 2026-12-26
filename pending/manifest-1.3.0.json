@@ -112,14 +112,6 @@
       "side": "client"
     },
     {
-      "path": "config/fml.toml",
-      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.2.5/config--fml.toml",
-      "sha1": "098470f9db1af6c6766b47c77252e5cbb124b861",
-      "size": 1550,
-      "mode": "replace",
-      "side": "both"
-    },
-    {
       "path": "config/cobbleloots.json",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.2.30/config--cobbleloots.json",
       "sha1": "c6f879e760bae0533be0b3d0f2e6f903ef6393b6",
@@ -844,14 +836,6 @@
       "url": "https://edge.forgecdn.net/files/9262/12/MoreCobblemonTweaks-neoforge-1.3.6.jar",
       "sha1": "9babcba4c8a385652dae93734fcd08bb8537c9cd",
       "size": 139177,
-      "mode": "replace",
-      "side": "client"
-    },
-    {
-      "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
-      "url": "https://edge.forgecdn.net/files/9398/803/moreculling-neoforge-1.21.1-1.0.11.jar",
-      "sha1": "ea5ea2c826af8d8d4682d6cd867acb8e8ea983e7",
-      "size": 337255,
       "mode": "replace",
       "side": "client"
     },
@@ -2160,14 +2144,6 @@
       "side": "both"
     },
     {
-      "path": "mods/jei-1.21.1-neoforge-19.76.1.481.jar",
-      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--jei-1.21.1-neoforge-19.76.1.481.jar",
-      "sha1": "5049346ee5d60346dab7546638601a884faa167b",
-      "size": 7103608,
-      "mode": "replace",
-      "side": "both"
-    },
-    {
       "path": "mods/let_it_walk-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--let_it_walk-1.0.0.jar",
       "sha1": "dd12570531aa60466067c677ae0da29bb7200ca5",
@@ -3080,14 +3056,6 @@
       "side": "both"
     },
     {
-      "path": "mods/the_beyond-1.0.2.jar",
-      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--the_beyond-1.0.2.jar",
-      "sha1": "7607410d4eff1df05f1754dbb425ed73633b3b61",
-      "size": 13900557,
-      "mode": "replace",
-      "side": "both"
-    },
-    {
       "path": "mods/tombstone-neoforge-1.21.1-9.5.6.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--tombstone-neoforge-1.21.1-9.5.6.jar",
       "sha1": "d830d16caa20b0d23a44ed6b1d339bc22afc2460",
@@ -3220,6 +3188,38 @@
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-region-towns-rp.zip",
       "sha1": "0ec8d372c26323d9271c05f2695ef365d9c1ed9f",
       "size": 416687,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "config/fml.toml",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/config--fml.toml",
+      "sha1": "b114575c7cb89dbaab81c47b2858c15da4b84958",
+      "size": 1518,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.70.0.469.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--jei-1.21.1-neoforge-19.70.0.469.jar",
+      "sha1": "363f10ce1d8918381a125cc1e8d800caf1bcb40e",
+      "size": 4784333,
+      "mode": "replace",
+      "side": "both"
+    },
+    {
+      "path": "mods/nitro-1.5.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--nitro-1.5.0.jar",
+      "sha1": "93676b8efed27454c4380fee10ce872f0ce94706",
+      "size": 404974,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
+      "path": "mods/zambielib-1.3.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--zambielib-1.3.0.jar",
+      "sha1": "d879c1e89598298c221f81d9c6e5074b8cc0617c",
+      "size": 137196,
       "mode": "replace",
       "side": "client"
     }
@@ -3369,6 +3369,21 @@
     "mods/rustlingspots-neoforge-6.0.jar",
     "mods/whosthatpokemon-neoforge-1.1.2.jar",
     "config/infinity/modular/rustlingspots/particles.json",
-    "config/infinity/modular/rustlingspots/sounds.json"
+    "config/infinity/modular/rustlingspots/sounds.json",
+    "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
+    "mods/the_beyond-1.0.2.jar",
+    "config/infinity/modular/the_beyond/items.json",
+    "config/infinity/modular/the_beyond/particles.json",
+    "config/infinity/modular/the_beyond/mobs.json",
+    "config/infinity/modular/the_beyond/effects.json",
+    "config/infinity/modular/the_beyond/sounds.json",
+    "config/infinity/modular/the_beyond/tags.json",
+    "config/infinity/modular/the_beyond/surface_rule/attracta_expanse.json",
+    "config/infinity/modular/the_beyond/biomes.json",
+    "config/infinity/modular/the_beyond/structures.json",
+    "config/infinity/modular/the_beyond/loot_tables.json",
+    "config/infinity/modular/the_beyond/fluids.json",
+    "config/infinity/modular/the_beyond/blocks.json",
+    "mods/jei-1.21.1-neoforge-19.76.1.481.jar"
   ]
 }
