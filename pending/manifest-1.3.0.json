@@ -3222,6 +3222,14 @@
       "size": 137196,
       "mode": "replace",
       "side": "client"
+    },
+    {
+      "path": "mods/funkmodels-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkmodels-1.0.0.jar",
+      "sha1": "39c9baff1c811994b4705b394fab037268246909",
+      "size": 12094,
+      "mode": "replace",
+      "side": "client"
     }
   ],
   "remove": [
@@ -3384,6 +3392,7 @@
     "config/infinity/modular/the_beyond/loot_tables.json",
     "config/infinity/modular/the_beyond/fluids.json",
     "config/infinity/modular/the_beyond/blocks.json",
-    "mods/jei-1.21.1-neoforge-19.76.1.481.jar"
+    "mods/jei-1.21.1-neoforge-19.76.1.481.jar",
+    "mods/funkmodels-0.1.0.jar"
   ]
 }
