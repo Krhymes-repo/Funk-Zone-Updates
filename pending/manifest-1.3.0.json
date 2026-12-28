@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.307.jar",
+      "path": "mods/funkfrontier-1.99.308.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "808fafc33460049b40869043ea53eece241baae7",
-      "size": 27394281,
+      "sha1": "7b6363b85b108fd6cd68ecd704ff3347735abdab",
+      "size": 27409548,
       "mode": "replace",
       "side": "both"
     },
@@ -3384,6 +3384,7 @@
     "mods/funkfrontier-1.99.301.jar",
     "mods/funkfrontier-1.99.302.jar",
     "mods/funkfrontier-1.99.306.jar",
+    "mods/funkfrontier-1.99.307.jar",
     "mods/rustlingspots-neoforge-6.0.jar",
     "mods/whosthatpokemon-neoforge-1.1.2.jar",
     "config/infinity/modular/rustlingspots/particles.json",
