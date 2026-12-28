@@ -1157,7 +1157,7 @@
 	]
 	quest.1D590C9473679721.title: "&eGreater Focus of Air"
 	quest.1D8D6CB19171ADBE.quest_desc: [
-		"The overworld is the &aHomestead&r: claim land, build a base, farm and mine. The &aCommons&r is the shared village with Bea, Orrin and Gwen's shops by the fountain."
+		"The overworld is the &aHomestead&r: claim land, build a base, farm and mine. The &aCommons&r in the middle is shared ground, with the mall and Bea, Orrin and Gwen's shops."
 		""
 		"&7Hostile mobs roam outside claims, so bring a torch."
 	]
@@ -1762,11 +1762,11 @@
 		"The &bDiamond Gloves&r are a pair of Gloves, needed to &ncomplete&r the &bDiamond Armor Set&r."
 	]
 	quest.2E5A79A6455D4D91.quest_desc: [
-		"Welcome to &dFunk Zone&r: &5Shadows over Kanto&r, our friends-only Cobblemon server."
+		"Welcome to &dFunk Zone&r, our friends-only Cobblemon server."
 		""
 		"This book has a chapter for most of the big mods in the pack. They are all optional: do whatever you like, in any order. Tick this quest to get started."
 		""
-		"&7Tip: the quest book button in your inventory opens this book any time."
+		"&7Tip: this book is the Quests app on your Pokébook. Press &e;&7 to open the phone, or J to come straight here."
 	]
 	quest.2E5A79A6455D4D91.title: "Welcome to Funk Zone!"
 	quest.2EC0C8A60DE4E50B.quest_desc: [
@@ -2371,7 +2371,7 @@
 	]
 	quest.3F3AA947F595FE70.title: "Apricorn Magnate"
 	quest.3F79AE197F2061D5.quest_desc: [
-		"The Gadget Garage upstairs in the Galleria sells bikes and toys: the Hover Stick, Grind Board, Pogo Stick and more. Every gadget can also be crafted."
+		"Gadgeteer Gus's booth in the Commons Mall sells bikes and toys: the Hover Stick, Grind Board, Pogo Stick and more. Every gadget can also be crafted."
 	]
 	quest.3F79AE197F2061D5.title: "Gadget Garage"
 	quest.3FD026E036813FD3.quest_desc: [
@@ -2454,7 +2454,7 @@
 	]
 	quest.41B1AB2D971A78D8.title: "Research Assistant"
 	quest.41CE39B4C7B284CB.quest_desc: [
-		"Open your &dPlayer Profile&r from the head button next to the recipe book in your inventory. It shows your stats for every world, your party and your outfits."
+		"Open your &dPokébook&r with &e;&r or the phone button in your inventory. Its apps hold your trainer card, your stats for every world, your party, quests, outfits and more."
 		""
 		"Type &e/whatsnew&r any time to see the latest patch notes."
 	]
@@ -2774,7 +2774,7 @@
 		"You are able to make bigger trains but you may have collisions with other trains and obstacles."
 	]
 	quest.4919D5AF64D0B300.quest_desc: [
-		"Pay the fee at the Safari gatehouse, take your Safari Balls and catch what you can. No battles in there, and the square moves every morning at 5 AM."
+		"Pay the fee to Warden Hale at the Safari gate, on the west wall of the mall's Adventure Hall, take your Safari Balls and catch what you can. No battles in there, and the square moves every morning at 5 AM."
 	]
 	quest.4919D5AF64D0B300.title: "The Safari Zone"
 	quest.4951464B9C0BFED0.quest_desc: [
@@ -3275,7 +3275,7 @@
 	]
 	quest.56004A1EB32622CB.title: "&cPyromancer's Set"
 	quest.5601ED844635FB54.quest_desc: [
-		"The &cProving Grounds&r is the combat world. Swap to your kit in the Citadel, run the Trials with friends and spend Valor Marks in the hall shops. Grow your skills on the &6Proving Web&r."
+		"The &cProving Grounds&r are five combat Trials. Their gates are in the Citadel, a short walk west of the Commons. Bring your own gear, run a Trial with friends and spend Valor Marks in the Citadel's shops. Grow stronger on the Combat tree of the &6Skill Web&r."
 	]
 	quest.5601ED844635FB54.title: "The Proving Grounds"
 	quest.5645ED6BE48F2B05.title: "Holystone"
@@ -3344,7 +3344,7 @@
 	]
 	quest.58141EAAB5B40F66.title: "&6Auto-Crafting"
 	quest.589DD2ABAA2D84E2.quest_desc: [
-		"Funk Zone is a friends server. Make a team in this book (top left, the team button) to share quest progress with your friends, or stay solo. Your call!"
+		"Funk Zone is a friends server. Make a team to share quest progress in this book with your friends (type &e/ftbteams party create&r, then &e/ftbteams party invite <name>&r), or stay solo. Your call!"
 	]
 	quest.589DD2ABAA2D84E2.title: "Better Together"
 	quest.58A1BB590FF9DE00.quest_desc: [
@@ -3951,7 +3951,7 @@
 		"Inventory Cables can be used to connect parts of your storage system. However, one Inventory Connector must be present in the system. Multiple Inventory Connectors can be used to connect larger inventories, connected with cables."
 	]
 	quest.694C3BBE8F3A59FE.quest_desc: [
-		"The &bNexus&r is the sky cathedral where new players arrive. Its portals lead to every Funk Zone world: Funk City, the Homestead, the Safari Zone, Duel World and the Proving Grounds."
+		"The &bNexus&r is a cathedral in the sky, through the portal by the mall's north door. Its golden portal leads on to Duel World; The Wilds portal brings you back to the Commons."
 	]
 	quest.694C3BBE8F3A59FE.title: "The Nexus"
 	quest.69569B971D8224E2.quest_desc: [
@@ -4642,9 +4642,9 @@
 		"Train Stations are used to create, disassemble, and guide Trains."
 	]
 	quest.7B5C85B3345AEFA1.quest_desc: [
-		"Every trainer needs a partner. Pick your starter Pokémon when the game asks you to."
+		"Every trainer needs a partner. Pick your starter from the tables in Professor Cedar's lab, in the Commons Mall."
 		""
-		"Lost the menu? Ask an admin, or use the starter picker in your Player Profile."
+		"Stuck? Ask an admin."
 	]
 	quest.7B5C85B3345AEFA1.title: "Pick Your Partner"
 	quest.7B8F2B9EBBF1A4CB.quest_desc: [
@@ -4853,11 +4853,11 @@
 	]
 	quest.7FB4C254337B9599.title: "Ocean Battler"
 	quest.7FDC3D164A882421.quest_desc: [
-		"&eFunk City&r is the heart of the server: shops, gyms, the Ranger Station, the Purification Center and the Gadget Garage in the Galleria."
+		"The &eCommons Mall&r is the heart of the server: shops, Professor Cedar's lab, the Ranger Station, the Purification Center upstairs and the Safari gate in the Adventure Hall."
 		""
-		"Outside the dome lies the &2Wilds&r ring with its eight gates. Rumour has it surveyors left secrets out there..."
+		"Under the lawn is the &6Town Gate wing&r. Its eight gates lead to the gym towns, from Pewter City to Viridian City. Each badge opens the next one."
 	]
-	quest.7FDC3D164A882421.title: "Funk City"
+	quest.7FDC3D164A882421.title: "The Commons Mall"
 	quest.7FEA7959D45D014D.quest_desc: [
 		"The &bAether&r is a hostile, paradise-like dimension of &o&bfloating islands&r high in the sky, where you can begin a &o&bnew survival adventure&r packed with &o&bnew ores&r, &o&bmythical creatures&r and perilous &6Dungeons&r."
 		""
@@ -4891,7 +4891,7 @@
 	task.2755F584C35EB1D9.title: "Starter Types"
 	task.280E276249CFD28A.title: "Visit Jungle"
 	task.2897FAEB2EF6F001.title: "Enter the Safari Zone"
-	task.29A13B2872246483.title: "Visit Funk City"
+	task.29A13B2872246C71.title: "Visit the Commons Mall"
 	task.2A1DAE5E0289096D.title: "Find Bastion"
 	task.2C2385FEE395B08F.title: "Build a storage room with a Controller and 5+ storage blocks"
 	task.2C54EA5297576E29.title: "Visit River"

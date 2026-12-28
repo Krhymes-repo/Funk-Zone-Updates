@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.302.jar",
+      "path": "mods/funkfrontier-1.99.306.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "2b9f9ac90d49193c7d951abda3397d31a1c2ac02",
-      "size": 27081612,
+      "sha1": "0be35c8d1de7d326500464375c6ee4f5bd72e6d4",
+      "size": 27357815,
       "mode": "replace",
       "side": "both"
     },
@@ -98,8 +98,8 @@
     {
       "path": "config/fancymenu/customization/cobbleverse_pause_menu_curseforge.txt",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.2/config--fancymenu--customization--cobbleverse_pause_menu_curseforge.txt",
-      "sha1": "030c17b0e65df5104e04c0fbe606370f612710ef",
-      "size": 47861,
+      "sha1": "3d49af063233beed9ed1b4caf6459b12ea55e9d5",
+      "size": 47793,
       "mode": "replace",
       "side": "client"
     },
@@ -2394,8 +2394,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/config--ftbquests--quests--lang--en_us.snbt",
-      "sha1": "163f66ff3755a9edf0089f1dd6a66e0eb357d4d2",
-      "size": 203952,
+      "sha1": "e08e5f5d25abb87ef5aade9840ca5bd289c1fffe",
+      "size": 204212,
       "mode": "replace",
       "side": "both"
     },
@@ -2626,8 +2626,8 @@
     {
       "path": "config/ftbquests/quests/chapters/welcome.snbt",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/config--ftbquests--quests--chapters--welcome.snbt",
-      "sha1": "d0f8b040f221743b0ef21994a0021e5d00592db6",
-      "size": 4512,
+      "sha1": "00c19c6e8c19d5fe85db67047d5557aa734c7d94",
+      "size": 4640,
       "mode": "replace",
       "side": "both"
     },
@@ -3192,6 +3192,14 @@
       "side": "client"
     },
     {
+      "path": "resourcepacks/Funk Region Music RP.zip",
+      "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-region-music-rp.zip",
+      "sha1": "c338904e73b66d60f66cc36d552321a5d50de37b",
+      "size": 27298034,
+      "mode": "replace",
+      "side": "client"
+    },
+    {
       "path": "config/fml.toml",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/config--fml.toml",
       "sha1": "b114575c7cb89dbaab81c47b2858c15da4b84958",
@@ -3374,6 +3382,7 @@
     "mods/funkfrontier-1.99.299.jar",
     "mods/funkfrontier-1.99.300.jar",
     "mods/funkfrontier-1.99.301.jar",
+    "mods/funkfrontier-1.99.302.jar",
     "mods/rustlingspots-neoforge-6.0.jar",
     "mods/whosthatpokemon-neoforge-1.1.2.jar",
     "config/infinity/modular/rustlingspots/particles.json",

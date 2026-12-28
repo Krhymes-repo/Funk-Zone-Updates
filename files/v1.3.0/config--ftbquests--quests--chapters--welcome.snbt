@@ -75,7 +75,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2E5A79A6455D4D91"]
+			dependencies: ["7FDC3D164A882421"]
 			icon: {
 				id: "minecraft:end_portal_frame"
 			}
@@ -90,11 +90,11 @@
 				id: "7947DDD166B78AC9"
 				type: "dimension"
 			}]
-			x: 0.0d
+			x: 3.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["694C3BBE8F3A59FE"]
+			dependencies: ["2E5A79A6455D4D91"]
 			icon: {
 				id: "minecraft:bell"
 			}
@@ -105,15 +105,26 @@
 				xp: 75
 			}]
 			tasks: [{
-				dimension: "funkcity:city"
-				id: "29A13B2872246483"
-				type: "dimension"
+				dimension: "minecraft:overworld"
+				id: "29A13B2872246C71"
+				ignore_dimension: false
+				position: [I;
+					20
+					70
+					-1172
+				]
+				size: [I;
+					78
+					32
+					92
+				]
+				type: "location"
 			}]
-			x: -2.0d
-			y: 3.0d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["694C3BBE8F3A59FE"]
+			dependencies: ["7FDC3D164A882421"]
 			icon: {
 				id: "minecraft:grass_block"
 			}
@@ -132,7 +143,7 @@
 				id: "66C29413012CE15C"
 				type: "dimension"
 			}]
-			x: 0.0d
+			x: -1.0d
 			y: 4.0d
 		}
 		{
@@ -151,7 +162,7 @@
 				id: "2897FAEB2EF6F001"
 				type: "dimension"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 4.0d
 		}
 		{
@@ -170,11 +181,11 @@
 				id: "343133E1D5063CD2"
 				type: "dimension"
 			}]
-			x: 2.0d
-			y: 4.0d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["694C3BBE8F3A59FE"]
+			dependencies: ["7FDC3D164A882421"]
 			icon: {
 				id: "minecraft:iron_sword"
 			}
@@ -189,8 +200,8 @@
 				id: "54CB0BB017AC64B3"
 				type: "dimension"
 			}]
-			x: 4.0d
-			y: 3.0d
+			x: 1.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["5601ED844635FB54"]
@@ -208,7 +219,7 @@
 				id: "55738AEAB5497954"
 				type: "dimension"
 			}]
-			x: 6.0d
+			x: 3.0d
 			y: 4.0d
 		}
 		{

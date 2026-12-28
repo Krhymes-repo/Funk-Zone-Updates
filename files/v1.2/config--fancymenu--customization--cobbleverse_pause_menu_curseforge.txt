@@ -343,7 +343,7 @@ layout_action_executable_blocks {
 
 element {
   interactable = true
-  source = %#FF4FD8%**FUNK CITY**%#% %#D3D3D3%on COBBLEVERSE [1.7.42-CF](click:open_changelogs) [%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
+  source = %#FF4FD8%**FUNK ZONE**%#% %#D3D3D3%on COBBLEVERSE%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false
