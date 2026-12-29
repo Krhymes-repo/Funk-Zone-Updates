@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.326.jar",
+      "path": "mods/funkfrontier-1.99.329.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "fb86668bbc4078de78abe0098f52023f9593870c",
-      "size": 28219893,
+      "sha1": "4c023f5765e5c086155c7e8cf52a1c3125d81f71",
+      "size": 28225741,
       "mode": "replace",
       "side": "both"
     },
@@ -58,8 +58,8 @@
     {
       "path": "datapacks/Funk Zone DP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/datapacks--Funk_Zone_DP.zip",
-      "sha1": "ec8ce198b2debf7f3832028d19365468863a4656",
-      "size": 7063348,
+      "sha1": "b5d9b8e00b63930e06b42f7496aa99751bd8f928",
+      "size": 7080355,
       "mode": "replace",
       "side": "both"
     },
@@ -3061,6 +3061,7 @@
     "mods/valhelsia_core-neoforge-1.21.1-1.1.6.jar",
     "mods/villagesbeyond-1.0.0-for-neoforge-1.21.1.jar",
     "mods/funkfrontier-1.99.308.jar",
-    "mods/funkfrontier-1.99.322.jar"
+    "mods/funkfrontier-1.99.322.jar",
+    "mods/funkfrontier-1.99.326.jar"
   ]
 }
