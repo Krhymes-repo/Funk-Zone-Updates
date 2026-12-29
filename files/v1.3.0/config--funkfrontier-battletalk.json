@@ -1,0 +1,30 @@
+{
+  "default": {
+    "first_blood": [
+      "You're good! You came prepared.",
+      "You're stronger than I expected.",
+      "That one hurt!",
+      "That was lucky. It won't happen again."
+    ],
+    "player_faint": [
+      "That's one down!",
+      "That's the way!",
+      "You didn't expect that, did you?"
+    ],
+    "last": [
+      "This is my strongest Pokemon!",
+      "This is my last Pokemon, but I'm not giving up!",
+      "I\u0027m not finished yet!"
+    ],
+    "lose": [
+      "Good battle. You earned that win.",
+      "That was my last one. Good battle!",
+      "So that's how strong you are."
+    ],
+    "win": [
+      "Train a bit more and come back.",
+      "Good try. Let's battle again some time."
+    ]
+  },
+  "trainers": {}
+}

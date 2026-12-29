@@ -24,7 +24,6 @@
 	chapter.321A10E016667B9D.title: "&cFlux Networks"
 	chapter.3C393945D0B470C4.title: "&eThe Aether"
 	chapter.3D123A573045BD01.title: "&5Mega Evolution"
-	chapter.3F43780FBFE21442.title: "&3Deeper and Darker"
 	chapter.437019BA916F67D6.title: "&aFarmer's Delight"
 	chapter.5061CB62D2C6877E.title: "&3Ars Elemental"
 	chapter.5544F87BB024A569.title: "&bPokémon: Adventure"
@@ -34,7 +33,6 @@
 		"Machinery, gadgets, ore processing \\& more.."
 	]
 	chapter.60C48B3089301241.title: "&5Ender IO"
-	chapter.614CDD513CA3C468.title: "&eTom's Simple Storage"
 	chapter.6E8032B132003FB6.title: "&dPokémon: Utility"
 	chapter.6E9961464D4D5D4E.title: "&6Pokémon: Catching"
 	chapter.7023B9BC0410CC38.chapter_subtitle: [
@@ -65,9 +63,9 @@
 	]
 	quest.0048D49CFF69A4B8.title: "Pokédex Started"
 	quest.005293C9F423648C.quest_desc: [
-		"You have mastered all four elemental schools, bound three familiars, automated your defences, and collected every caster tome. The elements themselves seem to answer when you raise a hand."
+		"You have mastered all four elemental schools, bound three familiars, automated your defences, and collected every caster tome."
 		""
-		"&6&oThe Grand Elementalist is not a title that is earned. It is recognised.&r"
+		"&6This is the highest rank in Ars Elemental.&r"
 	]
 	quest.005293C9F423648C.title: "&6&lGrand &5Elementalist"
 	quest.008A54FF9BCA1A9F.quest_desc: [
@@ -145,24 +143,12 @@
 		"  for bridging the two systems."
 	]
 	quest.017ECD73490B0EBE.title: "The Warehouse"
-	quest.018721438D131C18.quest_desc: [
-		"Before the Otherside, the Deep Dark. Find a naturally-generated &0Sculk biome&r — usually at Y ≤ -52 — and begin exploring its &8Ancient Cities&r."
-		""
-		"Move slowly. A Sculk Shrieker that detects you twice will summon the &cWarden&r, and you are nowhere near ready for that."
-	]
-	quest.018721438D131C18.title: "&8Descent into the &0Deep Dark"
 	quest.01DB4A7E32119928.quest_desc: [
 		"Poké Balls are essential for catching Pokémon!"
 		""
 		"Craft your first Poké Ball."
 	]
 	quest.01DB4A7E32119928.title: "First Poké Ball"
-	quest.01FEE2B457900E8B.quest_desc: [
-		"Craft the complete &3Resonarium&r armor set. Protection falls between Diamond and Netherite, and the set has enchantability to spare."
-		""
-		"A sensible choice for your first descent into the Otherside, before you can face the &cWarden&r for something finer."
-	]
-	quest.01FEE2B457900E8B.title: "&3Resonarium Armor Set"
 	quest.021F338CD2E997D2.quest_desc: [
 		"The Stressometer is used to measure the amount of Stress on a Shaft. This stress is the \"load\" of the system."
 	]
@@ -225,15 +211,6 @@
 		"Catch a Water type Pokémon."
 	]
 	quest.0436CD4642F8D1D1.title: "Water Type Catcher"
-	quest.045F64DA7514DF9D.quest_desc: [
-		"The &3Sculk Transmitter&r is one of the rare tools of the Otherside — a wireless remote that can teleport the user to a linked location with a burst of sculk energy."
-		""
-		"Found in Ancient Temple Basement chests and rarely dropped by boss mobs."
-	]
-	quest.045F64DA7514DF9D.title: "&3Sculk Transmitter"
-	quest.04865E464D19075B.quest_desc: [
-		"The Inventory Configurator is a useful item in determining which blocks are connected to an Inventory Connecter. When right-clicking with it on an Inventory Connector block all connected inventories will be highlighted. Also the Configurator can be used to exclude blocks from the Inventory Connector if desired. It can also be used to place Item Filters on storage blocks."
-	]
 	quest.04C91212BFF3DFF2.quest_desc: [
 		"Catch the Water type Vaporeon!"
 		""
@@ -284,10 +261,6 @@
 	quest.069609AAE127A730.quest_desc: [
 		"Improved &o&aSpeed&r and fuel &dEfficiency&r."
 	]
-	quest.06BF1394D43CB698.quest_desc: [
-		"&bEcho Shards&r are scattered among Ancient City loot chests. They are the base for Recovery Compasses — and, more importantly, the core ingredient of &bReinforced Echo Shards&r, which gate the Warden-tier smithing recipes."
-	]
-	quest.06BF1394D43CB698.title: "&bEcho Shard"
 	quest.06DC1991096B187E.quest_desc: [
 		"Plains battles await!"
 		""
@@ -317,7 +290,7 @@
 		"- Use shields to block its projectiles"
 		"- Watch for its spinning attack pattern"
 	]
-	quest.0712B3776336E149.quest_subtitle: "An unholy contraption"
+	quest.0712B3776336E149.quest_subtitle: "Beat The Harbinger"
 	quest.0720A99E79EE351A.quest_desc: [
 		"&dSliders&r is a boss found in the &6Bronze Dungeons&r. "
 		""
@@ -374,13 +347,10 @@
 		"The &bAdvanced Spell Prism&r extends Ars Nouveau's spell relay system with Dominion-Wand-precise aiming and support for &dPrism Lenses&r that modify any projectile passing through."
 	]
 	quest.094C2734E01D53A4.title: "&bAdvanced Spell Prism"
-	quest.0950F37C09F1D199.quest_desc: [
-		"A disguised version of the Inventory Connector Cable. Can be changed to look like any block type while still being functional."
-	]
 	quest.0959EC121025DF6E.quest_desc: [
 		"Defeat Bug type Pokémon!"
 		""
-		"Extermination time!"
+		"Bug types are weak to Fire, Flying and Rock."
 		""
 		"&eShort Playtime Quest&r"
 	]
@@ -478,7 +448,7 @@
 	]
 	quest.0B569A6E905B82F3.title: "Hammer of Kingbdogz"
 	quest.0B64F9FA4ADD9D31.quest_desc: [
-		"Build a portal and step into the Nether. The fortresses are rebuilt by YUNG's mods and they are bigger than you remember."
+		"Build a portal and step into the Nether. The fortresses here are bigger than usual."
 	]
 	quest.0B64F9FA4ADD9D31.title: "Into the Nether"
 	quest.0B765F7E1399B800.quest_desc: [
@@ -503,12 +473,6 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.0B9B271235F49997.title: "Fire Specialist"
-	quest.0BB694C8626CC985.quest_desc: [
-		"At a &dSmithing Table&r, combine a &fNetherite Sword&r, a &8Warden Upgrade Template&r, and a &bReinforced Echo Shard&r to forge the &c&lWarden Sword&r."
-		""
-		"It hits harder than Netherite and deals bonus damage to Sculk-aligned mobs."
-	]
-	quest.0BB694C8626CC985.title: "&c&lWarden Sword"
 	quest.0BE6D0AEC4AED866.title: "&eThe Inscriber Presses"
 	quest.0C0466B2F4365E23.quest_desc: [
 		"Energy Capacity: &b128,000,000&r &cFE&r"
@@ -609,7 +573,7 @@
 	quest.0E16379DB3695009.quest_desc: [
 		"Reach level 100 with a Pokémon!"
 		""
-		"Only true masters achieve this!"
+		"This takes a lot of training!"
 	]
 	quest.0E16379DB3695009.title: "Maximum Power!"
 	quest.0E4062E9B13EA2B9.quest_desc: [
@@ -697,7 +661,7 @@
 	]
 	quest.109ACD94CA4C934C.title: "Mountain Climber"
 	quest.10F0BEE1FF32CAAE.quest_desc: [
-		"&2Earth&r is the path of the unshaken. A Lesser Focus of Earth marks you as a practitioner of patient, grounded magic. Craft it at the Imbuement Chamber with 3 Earth Essence, 3 Gold Ingots, an Amethyst Shard, and 5,000 source."
+		"A &2Lesser Focus of Earth&r makes your Earth spells stronger. Craft it at the Imbuement Chamber with 3 Earth Essence, 3 Gold Ingots, an Amethyst Shard, and 5,000 source."
 	]
 	quest.10F0BEE1FF32CAAE.title: "&2Lesser Focus of Earth"
 	quest.11059D5E865D4F28.quest_desc: [
@@ -879,10 +843,6 @@
 		"&cLong Playtime Quest&r"
 	]
 	quest.15A00EAB067F0779.title: "Master Challenge"
-	quest.15BD86A2D8847110.quest_desc: [
-		"Complete the full Resonarium toolkit: &3axe&r, &3shovel&r, and &3hoe&r. Balanced for the player who wants better than Diamond without committing to Netherite's expense."
-	]
-	quest.15BD86A2D8847110.title: "&3Resonarium Toolkit"
 	quest.161359C2D796C943.quest_desc: [
 		"Catch a Fire type in a desert!"
 		""
@@ -917,17 +877,6 @@
 		"&cLong Playtime Quest&r"
 	]
 	quest.170EA11962EF19E9.title: "Ultimate Streak"
-	quest.1750DFE20BCDDC47.quest_desc: [
-		"The &3Otherside Portal&r is built from &3Reinforced Deepslate&r, the unbreakable block that forms the central archway of every Ancient City."
-		""
-		"Find the city's &3Reinforced Deepslate&r arch. Clear all sculk, sculk veins, and sculk catalysts from its surface — any sculk will block activation."
-		""
-		"Then right-click the frame with your &dHeart of the Deep&r. The portal ignites in swirling teal."
-	]
-	quest.1750DFE20BCDDC47.title: "&3&lThe &5Otherside Portal"
-	quest.17A800D7CE85D816.quest_desc: [
-		"The Storage Terminal connects to the inventory behind it and lists the items in a easy to search manner."
-	]
 	quest.17BBF2A0F29B315D.quest_desc: [
 		"Prove yourself in PvP!"
 		""
@@ -972,12 +921,6 @@
 		"A &dReturn Scroll&r takes you home in a pinch."
 	]
 	quest.18932EA034EBC096.title: "Return Scroll"
-	quest.191AE7CD016B4181.quest_desc: [
-		"Deep within the Otherside's Ancient Temples — and occasionally spawned from broken Ancient Vases in the overworld Deep Dark — stalks the &5Stalker&r: a stealth boss with a four-and-some percent spawn rate and a foul temper."
-		""
-		"Defeat it. It drops the &dSoul Crystal&r, the last component of the Soul Elytra and its only repair material (short of Mending)."
-	]
-	quest.191AE7CD016B4181.title: "&5&lThe &8Stalker"
 	quest.193EC38E025DA161.quest_desc: [
 		"&6Allthemodium&r adds endgame ores to the world that &o&benhance&r your modded experience."
 		""
@@ -996,12 +939,6 @@
 		"Catch an Electric type Pokémon."
 	]
 	quest.1975D192D8654507.title: "Electric Type Catcher"
-	quest.19AA22EA06314C86.quest_desc: [
-		"Step through the activated portal. You arrive in &5The Otherside&r: a dimension with a 1:1 coordinate ratio to the Overworld, a ceiling at Y=128, and an ambient light level of just &00.05&r."
-		""
-		"&4&oWrite down your portal coordinates.&r The Otherside offers no map, no compass, and no mercy. If you lose the portal, death is your only way home."
-	]
-	quest.19AA22EA06314C86.title: "&5&lEnter The &8Otherside"
 	quest.19BE08585240BD65.quest_desc: [
 		"The &9Freezer&r allowed you to &o&bfreeze&r certain items such as &o&brings&r or &o&bpendants&r and turn them into &o&bice versions&r."
 		""
@@ -1017,14 +954,11 @@
 	quest.19E194A893611E80.title: "Ice Type Catcher"
 	quest.19EF4D236BB0B9E2.title: "The Trinkets"
 	quest.1A428B1EE46ED28D.quest_desc: [
-		"The fifth focus walks a darker road. The &5Focus of Necromancy&r doubles duration of Anima-school spells and amplifies Heal and Phantom Grasp."
+		"This is the fifth focus. The &5Focus of Necromancy&r doubles duration of Anima-school spells and amplifies Heal and Phantom Grasp."
 		""
 		"Most importantly: summoned Wolves, Undead and Vexes that die while you wear this focus resurrect once as empowered revenants."
 	]
 	quest.1A428B1EE46ED28D.title: "&5Focus of &0Necromancy"
-	quest.1AD2615918168B43.quest_desc: [
-		"Emits a redstone signal if the specified item is below or above the set amount in the connected storage system."
-	]
 	quest.1AD7770ABB672614.quest_desc: [
 		"Catch a Pokémon at level 25 or higher!"
 		""
@@ -1081,12 +1015,6 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.1C54BFF530000889.title: "Steel Snake"
-	quest.1C59034A4EEFE3B4.quest_desc: [
-		"Slaying the &cWarden&r always drops a single &dHeart of the Deep&r. This is the activation key for the Otherside Portal — and it is never consumed by activation, so you may keep it."
-		""
-		"The Heart also detects and displays the heartbeats of nearby hostile creatures when held. A useful scanning tool in unfamiliar dimensions."
-	]
-	quest.1C59034A4EEFE3B4.title: "&d&lHeart of the &5Deep"
 	quest.1C77567E3D893D2B.quest_desc: [
 		"The &eME Level Emitter&r can indicate either the level of a specified item or the &dME Network&r energy level."
 		""
@@ -1119,15 +1047,6 @@
 		"  the Controller."
 	]
 	quest.1C9A745CDBBCF02D.title: "The Storage Controller"
-	quest.1CE4C5F3EF8053DA.quest_desc: [
-		"The &0Sculk Snapper&r is the Otherside's version of the zombie: numerous, relentless, and liable to appear from any patch of Sculk underfoot."
-		""
-		"Defeat one and collect a few drops of &7Soul Dust&r — a key ingredient of the Soul Elytra."
-	]
-	quest.1CE4C5F3EF8053DA.title: "&0Sculk Snapper"
-	quest.1CEE67A8488AC614.quest_desc: [
-		"A version of the Storage Terminal that also contains a 3x3 crafting interface. Useful to use with EMI as it can autofill recipes for anything in connected inventories."
-	]
 	quest.1CF38F3A8B9621F7.quest_desc: [
 		"&bPowah&r gives you easy, compact power. Everything starts with the &bEnergizing Orb&r."
 		""
@@ -1157,11 +1076,11 @@
 	]
 	quest.1D590C9473679721.title: "&eGreater Focus of Air"
 	quest.1D8D6CB19171ADBE.quest_desc: [
-		"The overworld is the &aHomestead&r: claim land, build a base, farm and mine. The &aCommons&r in the middle is shared ground, with the mall and Bea, Orrin and Gwen's shops."
+		"The overworld is &aKanto&r: claim land, build a base, farm and mine. &aPallet Town&r is where you arrive. Nobody can break anything inside the town; walk past its posts to build."
 		""
 		"&7Hostile mobs roam outside claims, so bring a torch."
 	]
-	quest.1D8D6CB19171ADBE.title: "The Homestead"
+	quest.1D8D6CB19171ADBE.title: "Kanto"
 	quest.1DD6C901FCFF7E44.quest_desc: [
 		"Dragon types are the ultimate challenge!"
 		""
@@ -1174,9 +1093,6 @@
 		"Collect one of each for your library."
 	]
 	quest.1DDF56563F78A4BD.title: "&6School Caster Tomes"
-	quest.1DE13961E741EE6F.quest_desc: [
-		"Inventory Trims can be used to bridge gaps within a connected inventory system. By placing one between two seperate storage blocks they can be detected by Inventory Connectors as if they were placed beside them."
-	]
 	quest.1E372979E36EF595.quest_desc: [
 		"Chesto Berries cure sleep!"
 		""
@@ -1328,7 +1244,7 @@
 	quest.21FDC3154F425866.quest_desc: [
 		"The &n&5Mechanical Harvester&r&r will harvest all mature crops it comes in contact with while moving forward"
 	]
-	quest.220A9BE41E8A82CD.quest_subtitle: "Get on the floor, everybody kill the Dinosaur!"
+	quest.220A9BE41E8A82CD.quest_subtitle: "This one is found in ancient structures. Bring a strong weapon."
 	quest.2260BF91CEE6C6D2.quest_desc: [
 		"Catch a Pokémon at level 40 or higher!"
 		""
@@ -1428,12 +1344,6 @@
 		"Obtain a Rare Candy."
 	]
 	quest.254D0937CD79A34C.title: "Sweet Treat"
-	quest.2580900FFF1F2D03.quest_desc: [
-		"The &3Sonorous Staff&r is the mod's signature magical weapon: a bass-deep ranged implement that fires echoing soul blasts."
-		""
-		"Crafted at a smithing table using Warden Carapaces and a Heart of the Deep."
-	]
-	quest.2580900FFF1F2D03.title: "&3Sonorous &6Staff"
 	quest.25C0188CCFACB532.quest_desc: [
 		"Craft a Paralyze Heal!"
 		""
@@ -1462,7 +1372,7 @@
 	quest.265D939DC4017E97.quest_desc: [
 		"The &cLesser Focus of Fire&r empowers spells of the Fire school while penalising the other three. Craft it at the &eImbuement Chamber&r with 3 Fire Essence, 3 Gold Ingots, an Amethyst Shard, and 5,000 source."
 		""
-		"A worthy first commitment for any aspiring pyromancer."
+		"This is a good first item for Fire magic."
 	]
 	quest.265D939DC4017E97.title: "&cLesser Focus of Fire"
 	quest.2678C1BBAE50EAB9.quest_desc: [
@@ -1527,13 +1437,6 @@
 		"&5Iron's Spells&r adds spellbooks you fill with spells from scrolls. Scrolls drop from mages and loot chests, and some villagers sell them."
 	]
 	quest.278A4E3A12EA9C4D.title: "A Spark of Magic"
-	quest.27AF71A7505EF456.quest_desc: [
-		"The &5Ancient Temple&r is the Otherside's signature structure: a layered ruin with an &aApex level&r above and a &cBasement level&r below. The basement chests hold the dimension's rarest rewards — but so do its traps and its guardians."
-		""
-		"Loot one completely."
-	]
-	quest.27AF71A7505EF456.quest_subtitle: "Loot an Ancient Temple in the Otherside"
-	quest.27AF71A7505EF456.title: "&5&lAncient &0Temple"
 	quest.28019D7BB48BC9E5.quest_desc: [
 		"Become a night specialist!"
 		""
@@ -1568,11 +1471,6 @@
 		"To know the &eLevels&r needed you can check &o&bJEI&r."
 	]
 	quest.28BA3715F66A1DC0.title: "&dInfusion Enchanting"
-	quest.2943F53890992E10.quest_desc: [
-		"A multi-segmented Sculk horror that skitters along ceilings and walls. &5Sculk Centipedes&r have surprising reach — keep your head on a swivel."
-	]
-	quest.2943F53890992E10.quest_subtitle: "Defeat a Sculk Centipede"
-	quest.2943F53890992E10.title: "&5Sculk Centipede"
 	quest.2954B6B0676BB18C.title: "Upgrades People, Upgrades"
 	quest.29666A0420DBA45D.quest_desc: [
 		"Craft a Thunder Stone!"
@@ -1646,9 +1544,9 @@
 	quest.2B674CB5B1D6B9B2.quest_desc: [
 		"Cataclysm adds challenging boss encounters and unique structures to explore."
 		""
-		"This questline will guide you through discovering and conquering these challenges, and the powerful rewards that await the victorious."
+		"This questline shows you where the bosses are, how to beat them and what they drop."
 		""
-		"Be warned: These bosses are not for the unprepared. Gather strong equipment before attempting these challenges."
+		"The bosses are hard. Bring strong equipment."
 	]
 	quest.2B8CCCB834402F5E.quest_desc: [
 		"&dInvisibility Cloak&r is a cloak that makes the wearer &ncompletely invisible&r!"
@@ -1679,7 +1577,7 @@
 	]
 	quest.2C1FC4092E37F673.title: "NPC Master"
 	quest.2C381AF2D60147EE.quest_desc: [
-		"Ancient cities hide the Warden. Sneak... or fight."
+		"The Warden lives in ancient cities. You can sneak past it or fight it."
 	]
 	quest.2C381AF2D60147EE.title: "Echoes in the Dark"
 	quest.2C46B66507BC308E.quest_desc: [
@@ -1713,7 +1611,7 @@
 	]
 	quest.2CCE3286EB2B858E.title: "Cave Explorer"
 	quest.2CEA6F3B35904531.quest_desc: [
-		"Past the Citadel lies the &6Ashen Reach&r, an open world of ash and embers with daily bosses. What you carry out is yours; what you drop stays."
+		"Past the Citadel lies the &6Ashen Reach&r, an open world with daily bosses. You keep what you carry out. If you fall, you drop what you were carrying."
 	]
 	quest.2CEA6F3B35904531.title: "The Ashen Reach"
 	quest.2D49E47D0F442B9E.quest_desc: [
@@ -1921,9 +1819,6 @@
 		"Max of &o&b16&r entities and minimum of &o&b1&r."
 	]
 	quest.32C4E734D11C5910.title: "&bMax Entities"
-	quest.32FAA578ECC7EA71.quest_desc: [
-		"Open Crates turn the blockspace in front of them into an inventory. This can allow Storage Terminals to see all of the dropped items within that block. The Open Crate can also be used to eject items onto the ground or into something like a lava source if you are trying to sort items using filters and don't want to keep the excess ones."
-	]
 	quest.336A8E164B8049BE.quest_desc: [
 		"Challenge powerful Pokémon!"
 		""
@@ -1962,11 +1857,6 @@
 		""
 		"A a general rule heavier metals inflict more damage, and lighter non metal iems are less damaging."
 	]
-	quest.34129BD48206A3B1.quest_desc: [
-		"Inventory Cable Connectors can be placed on the inventories to connect them to the network. This means that instead of connecting an Inventory Cable to a Inventory Connector you can directly use a Cable Connector for a singular inventory. Also using a configurator on a Cable Connector can allow you to add filters or change their priority."
-		""
-		"Also, placing an inventory connector cable on a beacon can allow for long distance inventory connection."
-	]
 	quest.341B0706250BA6E0.quest_desc: [
 		"&9Blue Gummy Swet&r is a &o&bsweet-smelling&r gummy, it can be found in &o&brandom chests&r in &6Bronze&r and &3Silver&r dungeons."
 		""
@@ -1985,7 +1875,7 @@
 	]
 	quest.348F1C089267D9A2.quest_subtitle: "Read a Book of Lore"
 	quest.34C817B72294A113.quest_desc: [
-		"Those drawn to mobility and lightning turn to the sky. Craft a &fLesser Focus of Air&r at the Imbuement Chamber with 3 Air Essence, 3 Gold Ingots, an Amethyst Shard, and 5,000 source."
+		"A &fLesser Focus of Air&r makes your Air spells stronger. Craft it at the Imbuement Chamber with 3 Air Essence, 3 Gold Ingots, an Amethyst Shard, and 5,000 source."
 	]
 	quest.34C817B72294A113.title: "&fLesser Focus of Air"
 	quest.351A533E03528004.quest_desc: [
@@ -2038,21 +1928,13 @@
 	]
 	quest.3616CF7BFB26E4C2.title: "Elite Challenge"
 	quest.36220E9C4AA437CE.quest_desc: [
-		"Not every practitioner is born with a green-thumb. Thankfully, mana naturally trickles out of molten lava, escaping into the air. This device assists in collecting these trace amounts of mana so they may be put to use."
+		"Mana slowly comes out of molten lava. This device collects it so you can use it."
 	]
 	quest.366FE9A975F0AE57.quest_desc: [
 		"The &bCharged Staff&f is just a simple powered staff which deals &o3&r &cHearts&r of damage and consumes &o300&r &bAE&r per hit."
 		""
 		"It also uses &npre-1.9 combat mechanics&r, meaning that you can &bspam-click&r with this like in the good old days."
 	]
-	quest.367AE77048A7B239.quest_desc: [
-		"You have faced the Warden and lived. You have traced the Otherside's every biome. You wear the carapace of your enemy and glide on the wings of the Shattered."
-		""
-		"Few mortals descend this far. Fewer still return with the full tally you now carry."
-		""
-		"&8&oThe Deep remembers you, and that is not a comforting thought.&r"
-	]
-	quest.367AE77048A7B239.title: "&5&lGrand Explorer of &0The Deep"
 	quest.367FF610B57BC5AD.quest_desc: [
 		"You're a scanning legend!"
 		""
@@ -2133,9 +2015,6 @@
 		"&eShort Playtime Quest&r"
 	]
 	quest.383DB5D44E2F128E.title: "Night Warrior"
-	quest.3848DFB51F77997B.quest_desc: [
-		"The Wireless Terminal makes it slightly easier to access any Storage Terminals. By right-clicking with one on a Storage Terminal you can access it from distances up to 16 blocks. This will still require the player to actively right click on the Storage Terminal however so line of sight is still required."
-	]
 	quest.38538C8FAB02C724.quest_desc: [
 		"The Sunken City is a flooded, ruined city that can be found in oceans."
 		""
@@ -2245,7 +2124,7 @@
 	quest.3C0842D274964D74.quest_desc: [
 		"It grows as any other plant, but its roots reach through the veil, soaking in more of the mana that infuses the earth. Growing these will serve two purposes to a budding practitioner."
 	]
-	quest.3C0842D274964D74.quest_subtitle: "The Mana Bloom sits at the border between the mundane and the magical"
+	quest.3C0842D274964D74.quest_subtitle: "The Mana Bloom is a magical plant."
 	quest.3C51A9C6A0DD176A.quest_desc: [
 		"The &4Other&r is filled to the brim with ore deposits, along with &9Ancient Forests&r. Within these forests you can find &dAncient Berries&r that grant &eNight Vision&r."
 		""
@@ -2281,9 +2160,9 @@
 	quest.3D16D314C45A6788.quest_desc: [
 		"You've conquered all the challenges that Cataclysm has to offer!"
 		""
-		"You are now a true master of the mod, wielding some of the most powerful artifacts in the game."
+		"You now have some of the most powerful items in the game."
 		""
-		"But remember, power comes with responsibility. Use these weapons wisely in your adventures!"
+		"Well done!"
 	]
 	quest.3D16D314C45A6788.quest_subtitle: "We did it! We saved the city!"
 	quest.3D2169E49386731D.quest_desc: [
@@ -2302,16 +2181,10 @@
 	quest.3D5623255BB50B22.quest_desc: [
 		"Improved &o&aSpeed&r and fuel &dEfficiency&r."
 	]
-	quest.3D5F0E829EE089BC.quest_desc: [
-		"The Inventory Connector merges all touching inventories. This can allow a Storage Terminal to see items in more than one storage block when used in combination with an Inventory Interface. The maximum range of detection is 16 blocks."
-	]
 	quest.3D61E0447324CA40.quest_desc: [
 		"Beyond combat, Ars Elemental gives you &aupgraded spell relays&r, &bwater automation&r, and &6elemental turrets&r that discount matching-school spells by 65%."
 	]
 	quest.3D61E0447324CA40.title: "&a&lAutomation and Utility"
-	quest.3D7AA7C9D0EA4738.quest_desc: [
-		"Item Filters are useful for determining if you only want certain items to be placed within an inventory in a connected system. For example if you had an Item Filter placed on a chest with iron ingots as a filtered item, only iron ingots would be able to be placed within that storage when using a Storage Terminal. This can allow chests to still be organized when inserting items into a system from a Storage Terminal."
-	]
 	quest.3D7DA9BE75600209.quest_desc: [
 		"Craft a large batch of Potions!"
 		""
@@ -2371,7 +2244,7 @@
 	]
 	quest.3F3AA947F595FE70.title: "Apricorn Magnate"
 	quest.3F79AE197F2061D5.quest_desc: [
-		"Gadgeteer Gus's booth in the Commons Mall sells bikes and toys: the Hover Stick, Grind Board, Pogo Stick and more. Every gadget can also be crafted."
+		"Gadgeteer Gus's garage upstairs in the hub sells bikes and toys: the Hover Stick, Grind Board, Pogo Stick and more. Every gadget can also be crafted."
 	]
 	quest.3F79AE197F2061D5.title: "Gadget Garage"
 	quest.3FD026E036813FD3.quest_desc: [
@@ -2390,9 +2263,6 @@
 		"If ever confused about a block, &6hold W to ponder&r."
 	]
 	quest.4008F78BC7405037.title: "Welcome!"
-	quest.4053CEAF021EF383.quest_desc: [
-		"Tag Item Filters are a more advanced version of the regular Item Filter that can specify multiple items with item tags. For example if you added the minecraft:planks tag to the filter it would allow any type of plank to be placed within the inventory."
-	]
 	quest.40E27434C6C91677.quest_desc: [
 		"&6Firenando&r — or the &cFlarecannon&r — is a fire-golem familiar with 80 health and 20 armor. When summoned, it patrols a Dominion-Wand-assigned area and automatically attacks hostile mobs with homing fire projectiles."
 		""
@@ -2618,7 +2488,7 @@
 	quest.45684560AC1DE231.quest_desc: [
 		"&4Vampire Blade&r is a &o&bmysterious&r Sword that has &dlife-stealing abilities&r."
 		""
-		"Holding it just makes you feel creepily empty..."
+		"You don't feel anything special when you hold it."
 	]
 	quest.45684560AC1DE231.title: "Vampire Blade"
 	quest.4596340D6F7B28BF.quest_desc: [
@@ -2762,14 +2632,6 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.48AE37C1F2FD8356.title: "Solar Evolution"
-	quest.48AEDD8F814D49F5.quest_desc: [
-		"The &cWarden&r is the deadliest creature in the Overworld. It cannot be stealthed around forever; sooner or later, you must fight it."
-		""
-		"Come prepared: full Resonarium or better, Protection IV where you can manage it, healing items, Ender Pearls, and blocks to wall yourself in. The Warden can two-shot unprepared players and will smell your heartbeat from across the city."
-		""
-		"Defeat it and collect its signature drop: the &8Warden Carapace&r."
-	]
-	quest.48AEDD8F814D49F5.title: "&c&lFace the &0Warden"
 	quest.4906B8FF2F71B4B6.quest_desc: [
 		"You are able to make bigger trains but you may have collisions with other trains and obstacles."
 	]
@@ -2818,12 +2680,6 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.49D0D32D628B69EB.title: "Badlands Explorer"
-	quest.49E65D060CC4D62C.quest_desc: [
-		"The &8Warden Upgrade Smithing Template&r is found in Ancient City chests. It is used at a Smithing Table to upgrade Netherite gear to &cWarden&r tier, alongside Reinforced Echo Shards."
-		""
-		"Duplicating it uses Netherrack and Diamonds, just like vanilla templates."
-	]
-	quest.49E65D060CC4D62C.title: "&8Warden Smithing Template"
 	quest.49F3B5329B6299FD.quest_desc: [
 		"You're becoming a scanning master!"
 		""
@@ -2840,9 +2696,6 @@
 		"&cLong Playtime Quest&r"
 	]
 	quest.49FCEA63A7F90B15.title: "Stone Master"
-	quest.4A19F1079E5990E6.quest_desc: [
-		"The Paint Kit can be used on Trims, Framed Cables, and Inventory Proxies to change them to have the appearance another block."
-	]
 	quest.4A6C262FBF9EE444.quest_desc: [
 		"Think of shafts as cables to transfer Kinetic &6Energy&r. "
 	]
@@ -3098,9 +2951,6 @@
 	quest.52056972CC56C85C.quest_desc: [
 		"&bSentry&r are hostile mobs in &6Bronze Dungeons&r."
 	]
-	quest.520969FABFECD0D0.quest_desc: [
-		"The Polymorphic Item Filter is essentially an easier to use verison of the regular Item Filter. Instead of having to specify items in the filter it will only allow items of the same type, that already exist within the inventory, to be placed in it."
-	]
 	quest.522D34024769B0BB.quest_desc: [
 		"The &eME Conversion Monitor&r is the upgraded version of the &2ME Storage Monitor&r."
 		""
@@ -3122,14 +2972,6 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.524E995E61945759.title: "Sun Eeveelution"
-	quest.5284257AC1E1CB35.quest_desc: [
-		"The &8Deep Dark&r keeps its secrets. Between the echoing wails, the warden's heartbeat, and the black silence of the Ancient Cities, something else waits."
-		""
-		"Beyond the &0Reinforced Deepslate&r archway at the city's heart lies &5The Otherside&r: a dimension of Sculk-choked valleys, bioluminescent forests, shattered giants, and the tools to tame them all."
-		""
-		"This chapter will take you from your first cautious Deep Dark descent, through the &cWarden&r, and into the depths of the Otherside itself."
-	]
-	quest.5284257AC1E1CB35.title: "Welcome to &8&lDeeper &0&land &8&lDarker"
 	quest.5287B1EED771D221.quest_desc: [
 		"The &cPhoenix Bow&r can be found in &6Bronze Dungeon&r chests."
 		""
@@ -3149,10 +2991,6 @@
 		"This only works with &aVanilla&r baby versions of mobs, &nnot modded&r."
 	]
 	quest.52CF0B91209D95FE.title: "&dYouthful"
-	quest.52DC200CB91AFBCF.quest_desc: [
-		"A &3Resonarium Pickaxe&r matches Netherite for harvest level and outlasts a Diamond tool. Essential for breaking deeper Otherside stones efficiently."
-	]
-	quest.52DC200CB91AFBCF.title: "&3Resonarium Pickaxe"
 	quest.52FDA1FDDAFDB8CE.quest_desc: [
 		"The &6Valkyrie Queen&r is a boss found in the &3Silver Dungeon&r. "
 	]
@@ -3223,10 +3061,6 @@
 		"To make this easier make a &6Salvaging Table&r."
 	]
 	quest.54892DFE14088E55.title: "Gem Dust"
-	quest.54C9BE39681C4591.quest_desc: [
-		"The &cWarden Pickaxe&r, upgraded from Netherite at the Smithing Table, mines faster and lasts longer than its predecessor. Its harvest level remains Netherite — the upgrade is in durability and speed."
-	]
-	quest.54C9BE39681C4591.title: "&c&lWarden Pickaxe"
 	quest.54CB8DB7B3073575.quest_desc: [
 		"The &6Molecular Assembler&r is a powered machine which crafts items, it can be upgraded by inserting &bAcceleration Card&r into it; once upgraded it is &nvery fast&r."
 		""
@@ -3275,7 +3109,7 @@
 	]
 	quest.56004A1EB32622CB.title: "&cPyromancer's Set"
 	quest.5601ED844635FB54.quest_desc: [
-		"The &cProving Grounds&r are five combat Trials. Their gates are in the Citadel, a short walk west of the Commons. Bring your own gear, run a Trial with friends and spend Valor Marks in the Citadel's shops. Grow stronger on the Combat tree of the &6Skill Web&r."
+		"The &cProving Grounds&r are five combat Trials. Their gates are in the Citadel, a dark fortress with its own gate in the hub. Bring your own gear, run a Trial with friends and spend Valor Marks in the Citadel's shops. Grow stronger on the Combat tree of the &6Skill Web&r."
 	]
 	quest.5601ED844635FB54.title: "The Proving Grounds"
 	quest.5645ED6BE48F2B05.title: "Holystone"
@@ -3347,9 +3181,6 @@
 		"Funk Zone is a friends server. Make a team to share quest progress in this book with your friends (type &e/ftbteams party create&r, then &e/ftbteams party invite <name>&r), or stay solo. Your call!"
 	]
 	quest.589DD2ABAA2D84E2.title: "Better Together"
-	quest.58A1BB590FF9DE00.quest_desc: [
-		"A disguised version of the Inventory Cable. Can be changed to look like any block type while still being functional."
-	]
 	quest.590509EC6825EFA9.quest_desc: [
 		"NPC trainers are waiting to challenge you!"
 		""
@@ -3390,10 +3221,6 @@
 		"This armor is &o&bonly obtainable&r by standing in &9water&r while wearing &6Phoenix Armor&r, &o&bconverting&r it to obsidian."
 	]
 	quest.59DFC225B554748C.title: "Obsidian Armor Set"
-	quest.5A2B38E53A0A9805.quest_desc: [
-		"Complete the Warden tool set: &caxe&r, &cshovel&r, and &choe&r. Each upgrades a Netherite counterpart for one &bReinforced Echo Shard&r at the Smithing Table."
-	]
-	quest.5A2B38E53A0A9805.title: "&cWarden Tool Set"
 	quest.5A6283B349987F89.quest_desc: [
 		"Catch a low-level Pokémon!"
 		""
@@ -3468,14 +3295,6 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.5C10931F8D3AD98A.title: "Morning Evolution"
-	quest.5C3D7976097DD2B2.quest_desc: [
-		"Combine 4 &8Sculk Bones&r, 2 &7Soul Dust&r, 1 &dSoul Crystal&r, and 1 &fElytra&r at a crafting table to forge the &1Soul Elytra&r."
-		""
-		"956 durability. 3 armor points. A built-in boost (default: B) that launches you forward with soul fire, no rockets required."
-		""
-		"The most sought-after reward of the Deeper Dark."
-	]
-	quest.5C3D7976097DD2B2.title: "&1&lSoul &9Elytra"
 	quest.5C5CC8CCAF2E0B69.quest_desc: [
 		"Medicinal Leeks are valuable crafting materials!"
 		""
@@ -3638,12 +3457,6 @@
 		"&cLong Playtime Quest&r"
 	]
 	quest.6054D8A76D5A9952.title: "Survival Instinct"
-	quest.60923C3815969721.quest_desc: [
-		"Upgrade all four Netherite armor pieces at the Smithing Table using &bReinforced Echo Shards&r and the &8Warden Template&r."
-		""
-		"The full set grants exceptional protection and — crucially — the Warden Helmet &nnegates the Darkness effect&r. Without it, extended stays in the Otherside are nearly impossible."
-	]
-	quest.60923C3815969721.title: "&c&lWarden Armor Set"
 	quest.60A374837C562281.quest_desc: [
 		"The &2Salvaging Table&r can finally get you materials and &dGem Dust&r without using &3Anvils&r."
 		""
@@ -3715,16 +3528,6 @@
 		"When ready, upgrade to level 9 version with 36 tanks and 9 steam engines. However, to get more power it must be lit with blaze burners."
 	]
 	quest.6272FE5A495BF7A1.title: "Steam"
-	quest.6292C7DB06FD076F.quest_desc: [
-		"The first step into the mod's weapon tier. The &3Resonarium Sword&r deals more damage than Diamond and holds a keener edge against sculk-aligned mobs."
-	]
-	quest.6292C7DB06FD076F.title: "&3Resonarium Sword"
-	quest.62F1A938CAC19C36.quest_desc: [
-		"Combine 4 &8Warden Carapace&r, 4 &7Phantom Membrane&r, and 1 &bEcho Shard&r in a crafting table to produce a single &bReinforced Echo Shard&r."
-		""
-		"A full set of Warden gear requires &nnine&r of these. Plan accordingly — that is nine Warden carapaces in the best case, and more likely twenty or more."
-	]
-	quest.62F1A938CAC19C36.title: "&bReinforced Echo Shard"
 	quest.6315B3EB3783BCE0.quest_desc: [
 		"Catch the powerful Blastoise!"
 		""
@@ -3776,10 +3579,6 @@
 		"Put the &eThermo Generator&r on a heat source (lava, magma, blaze blocks) and feed it water."
 	]
 	quest.64277BDF68734242.title: "Thermo Generator"
-	quest.64428A93E689FFB1.quest_desc: [
-		"You have set foot in every known biome of the Otherside. Few return to tell of more than one."
-	]
-	quest.64428A93E689FFB1.title: "&dCartographer of the &5Otherside"
 	quest.648B91ACE31E302E.quest_desc: [
 		"Find a Nether Fortress!"
 		""
@@ -3821,7 +3620,7 @@
 		"Use this to combine cataclysm item into even better ones!"
 	]
 	quest.659250416FB74A76.quest_desc: [
-		"Water magic favours the patient and the adaptive. Craft a &9Lesser Focus of Water&r at the Imbuement Chamber with 3 Water Essence, 3 Gold Ingots, an Amethyst Shard, and 5,000 source."
+		"A &9Lesser Focus of Water&r makes your Water spells stronger. Craft it at the Imbuement Chamber with 3 Water Essence, 3 Gold Ingots, an Amethyst Shard, and 5,000 source."
 	]
 	quest.659250416FB74A76.title: "&9Lesser Focus of Water"
 	quest.65AFF62159A3A470.quest_desc: [
@@ -3845,12 +3644,6 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.67121B55FAFA976F.title: "Grass Specialist"
-	quest.671DE3D77EC6860D.quest_desc: [
-		"&3Resonarium&r is an ore exclusive to the Otherside dimension. Its ingot resonates faintly with the sculk signal, sustaining a new tier of gear that sits between Diamond and Netherite."
-		""
-		"To obtain Resonarium in quantity you must first enter the Otherside — but a small starter pile is often hidden in Ancient City chests to tempt the curious."
-	]
-	quest.671DE3D77EC6860D.title: "&3Resonarium"
 	quest.677756C7E4E60361.quest_desc: [
 		"Maximum healing production!"
 		""
@@ -3859,12 +3652,6 @@
 		"&cLong Playtime Quest&r"
 	]
 	quest.677756C7E4E60361.title: "Hyper Potion Hoarder"
-	quest.679F126D4B387D17.quest_desc: [
-		"The &fShattered&r are the remnants of humans who lingered in the Otherside too long. Defeat them to collect &8Sculk Bones&r, the structural component of the Soul Elytra."
-		""
-		"You'll need at least four for a single Soul Elytra."
-	]
-	quest.679F126D4B387D17.title: "&8Bones of the &fShattered"
 	quest.67A8C5ADE6D776BD.quest_desc: [
 		"The &n&5Hose Pulley&r&r can pull and fill an area up to 10,000 blocks."
 		""
@@ -3947,13 +3734,10 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.68EEA4E50B8B1841.title: "Flame Lizard"
-	quest.68F63CE0E38F2BA9.quest_desc: [
-		"Inventory Cables can be used to connect parts of your storage system. However, one Inventory Connector must be present in the system. Multiple Inventory Connectors can be used to connect larger inventories, connected with cables."
-	]
 	quest.694C3BBE8F3A59FE.quest_desc: [
-		"The &bNexus&r is a cathedral in the sky, through the portal by the mall's north door. Its golden portal leads on to Duel World; The Wilds portal brings you back to the Commons."
+		"The &bhub&r is the colosseum you start in. The shops, the Pokémon Center, the Ranger Station, the Purification Center and the games stand round its plaza, with a gate to every world. The portal in any town brings you back here."
 	]
-	quest.694C3BBE8F3A59FE.title: "The Nexus"
+	quest.694C3BBE8F3A59FE.title: "The Hub"
 	quest.69569B971D8224E2.quest_desc: [
 		"Prove your dominance!"
 		""
@@ -4079,9 +3863,6 @@
 		"This upgrade is obtained by &o&bbrushing&r &2Suspicious Clay&r in the &5Ancient City&r."
 	]
 	quest.6ACB86B702E13F32.title: "Allthemodium Upgrade"
-	quest.6AFB79B3C4DA88BF.quest_desc: [
-		"The Advanced Wireless Terminal is essentially an upgraded version of the regular Wireless Terminal. When shift-right-clicking on a Storage Terminal with it you can bind it to that terminal so that when you are within 64 blocks of it you can access it from simply right clicking with the Advanced Wireless Terminal in hand. The range of it can be extended by building higher leveled beacons."
-	]
 	quest.6B0D0BF14A8FE7F9.quest_desc: [
 		"Grass types have unique strengths!"
 		""
@@ -4261,9 +4042,6 @@
 		""
 		"This is the functional opposite of the &6ME Export Bus&r."
 	]
-	quest.6FF505095C13E173.quest_desc: [
-		"Inventory Interfaces can be used to gain access to a connected inventory. By placing a Storage Terminal on one you will be able to see all items within the connected system."
-	]
 	quest.702BE694B0C565E5.quest_desc: [
 		"A modified furnace capable of generating &bAE&r Power instead of smelting ores. When placed on an &dME Network&r it will charge &eEnergy Cell&r or power other &nNetwork Devices&r."
 		""
@@ -4360,9 +4138,6 @@
 		""
 		"When &bright clicked&r on any network component it will give you &nbreak down&r of all the attached parts, and power storage / usage &ndetails&r for the network."
 	]
-	quest.7285900C387EC03A.quest_desc: [
-		"The Inventory Proxy extends the face of the block it is pointing towards. For example if you have it face towards a chest you can place a Storage Terminal on the proxy to access the inventory of the chest."
-	]
 	quest.72C037AD7BC80471.quest_desc: [
 		"Trading is your specialty!"
 		""
@@ -4444,7 +4219,7 @@
 	quest.754C896348D1485C.quest_desc: [
 		"Throw a Poké Ball at a Pokémon!"
 		""
-		"Whether you catch it or not, you tried!"
+		"It doesn't matter whether you catch it."
 	]
 	quest.754C896348D1485C.title: "First Throw"
 	quest.75558CF9320BE00D.quest_desc: [
@@ -4555,9 +4330,6 @@
 		"&6Mid Playtime Quest&r"
 	]
 	quest.78646C922C8D5EB8.title: "Fairy Type Catcher"
-	quest.788626E1D32A571D.quest_desc: [
-		"Can be used to import or export items from a storage network. Exporting from the network requires a filter."
-	]
 	quest.78886C3E37D14872.quest_subtitle: "&f&oEpic"
 	quest.78886C3E37D14872.title: "&5Arcane Sands"
 	quest.78BB15B24F8C2354.quest_desc: [
@@ -4642,7 +4414,7 @@
 		"Train Stations are used to create, disassemble, and guide Trains."
 	]
 	quest.7B5C85B3345AEFA1.quest_desc: [
-		"Every trainer needs a partner. Pick your starter from the tables in Professor Cedar's lab, in the Commons Mall."
+		"Every trainer needs a partner. Pick your starter from the tables in Professor Cedar's lab, in Pallet Town. Take the Kanto gate in the hub."
 		""
 		"Stuck? Ask an admin."
 	]
@@ -4676,10 +4448,6 @@
 		"Follow the river to find them!"
 	]
 	quest.7BB93EF6B20BE8DA.title: "River Tracker"
-	quest.7BF2E7C3165ED71C.quest_desc: [
-		"&7Soul Dust&r is harvested from &0Sculk Snappers&r and the elusive &8Sculk Leech&r, or crushing other &7sculk items&r. Bank a larger supply before attempting the &1Soul Elytra&r recipe — they have a way of being consumed faster than expected."
-	]
-	quest.7BF2E7C3165ED71C.title: "&7Soul Dust Stockpile"
 	quest.7C532D581C3C42D7.quest_desc: [
 		"§ePacking Tape§r is one of the most useful items in Sophisticated Storage."
 		"Right-click any Sophisticated Storage chest or barrel with Packing Tape "
@@ -4853,18 +4621,17 @@
 	]
 	quest.7FB4C254337B9599.title: "Ocean Battler"
 	quest.7FDC3D164A882421.quest_desc: [
-		"The &eCommons Mall&r is the heart of the server: shops, Professor Cedar's lab, the Ranger Station, the Purification Center upstairs and the Safari gate in the Adventure Hall."
+		"&ePallet Town&r is your first stop in Kanto: Professor Cedar's lab, a Pokémon Center, a small Mart and the portal back to the hub."
 		""
-		"Under the lawn is the &6Town Gate wing&r. Its eight gates lead to the gym towns, from Pewter City to Viridian City. Each badge opens the next one."
+		"Eight gym towns lie out in Kanto, from Pewter City to Viridian City. Beat a town's gym and the next one opens."
 	]
-	quest.7FDC3D164A882421.title: "The Commons Mall"
+	quest.7FDC3D164A882421.title: "Pallet Town"
 	quest.7FEA7959D45D014D.quest_desc: [
 		"The &bAether&r is a hostile, paradise-like dimension of &o&bfloating islands&r high in the sky, where you can begin a &o&bnew survival adventure&r packed with &o&bnew ores&r, &o&bmythical creatures&r and perilous &6Dungeons&r."
 		""
 		"To access the &bAether&r, you must construct an &o&bAether Portal&r in the &aOverworld&r. To create the portal, first build a rectangular &eGlowstone&r frame, ranging in size from a minimum of &o&b4x5&r blocks to a maximum of &o&b23x23&r blocks. Once the frame is built, it can be &o&bactivated&r by placing &9Water&r within the frame using a &9Water Bucket&r, melting a block of &bIce&r inside the frame, or using &3Dispensers&r."
 	]
 	quest.7FEA7959D45D014D.title: "Visit the &9Aether"
-	task.0167605C06C1D04E.title: "Simplifying Your Storage"
 	task.02319BBF99E377D9.title: "Visit Taiga"
 	task.026AC68CEE46D4A7.title: "Pick a starter"
 	task.02F83E207335E293.title: "Visit Dimension: &2The Beyond"
@@ -4891,7 +4658,7 @@
 	task.2755F584C35EB1D9.title: "Starter Types"
 	task.280E276249CFD28A.title: "Visit Jungle"
 	task.2897FAEB2EF6F001.title: "Enter the Safari Zone"
-	task.29A13B2872246C71.title: "Visit the Commons Mall"
+	task.29A13B2872246C71.title: "Visit Pallet Town"
 	task.2A1DAE5E0289096D.title: "Find Bastion"
 	task.2C2385FEE395B08F.title: "Build a storage room with a Controller and 5+ storage blocks"
 	task.2C54EA5297576E29.title: "Visit River"
@@ -4929,7 +4696,7 @@
 	task.617ADBFD123D8EE9.title: "Blank Pattern"
 	task.63FA9F82CC524CBB.title: "Find some Warp Dust"
 	task.64F0DC839772E4D8.title: "Certus Quartz Crystal"
-	task.66C29413012CE15C.title: "Visit the Homestead"
+	task.66C29413012CE15C.title: "Visit Kanto"
 	task.68732D4865AF2F9B.title: "Get a Pogo Stick"
 	task.6A40362A7E685913.title: "The Solution To Minecraft's Inventory Problem"
 	task.6ADBAEAAE9848BE0.title: "Craft a Storage Controller"
@@ -4937,7 +4704,7 @@
 	task.6F5203C947069C34.title: "Visit Mushroom Island"
 	task.6FB58202C316C71E.title: "Find and enter the Bronze Dungeon"
 	task.71A2FD238EF47BBC.title: "Craft a Hopper Upgrade"
-	task.7947DDD166B78AC9.title: "Visit the Nexus"
+	task.7947DDD166B78AC9.title: "Visit the hub"
 	task.7AA6FD94BE8ACD31.title: "Becoming A Master Chef"
 	task.7BF8AEB5EE9528FA.title: "Ultimate Explorer"
 	task.7EFB8C2375583C01.title: "Visit Mountain"
