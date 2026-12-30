@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.336.jar",
+      "path": "mods/funkfrontier-1.99.340.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "d38a8ee76a6fee1f7986878dd303eb3d1c5d5048",
-      "size": 28580785,
+      "sha1": "c592dff80056671c276bfb68d0fe59b08e7c809b",
+      "size": 28614033,
       "mode": "replace",
       "side": "both"
     },
@@ -2746,8 +2746,8 @@
     {
       "path": "resourcepacks/Funk Creatures RP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/resourcepacks--funk-creatures-rp.zip",
-      "sha1": "4a69db3cf4aebcf68be93a02071cb966aeeb7647",
-      "size": 3531399,
+      "sha1": "79aada4aa3d2c8c2334138012c6883b75001c94a",
+      "size": 4317753,
       "mode": "replace",
       "side": "client"
     },
@@ -3063,6 +3063,7 @@
     "mods/funkfrontier-1.99.308.jar",
     "mods/funkfrontier-1.99.322.jar",
     "mods/funkfrontier-1.99.326.jar",
-    "mods/funkfrontier-1.99.329.jar"
+    "mods/funkfrontier-1.99.329.jar",
+    "mods/funkfrontier-1.99.336.jar"
   ]
 }
