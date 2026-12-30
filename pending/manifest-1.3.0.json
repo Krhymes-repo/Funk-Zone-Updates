@@ -8,10 +8,10 @@
   },
   "files": [
     {
-      "path": "mods/funkfrontier-1.99.329.jar",
+      "path": "mods/funkfrontier-1.99.336.jar",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/mods--funkfrontier-1.0.0.jar",
-      "sha1": "4c023f5765e5c086155c7e8cf52a1c3125d81f71",
-      "size": 28225741,
+      "sha1": "d38a8ee76a6fee1f7986878dd303eb3d1c5d5048",
+      "size": 28580785,
       "mode": "replace",
       "side": "both"
     },
@@ -58,7 +58,7 @@
     {
       "path": "datapacks/Funk Zone DP.zip",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/datapacks--Funk_Zone_DP.zip",
-      "sha1": "b5d9b8e00b63930e06b42f7496aa99751bd8f928",
+      "sha1": "182cb46a11158c24d8e9c35864c88fcc0b0de4ca",
       "size": 7080355,
       "mode": "replace",
       "side": "both"
@@ -2074,8 +2074,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/config--ftbquests--quests--lang--en_us.snbt",
-      "sha1": "58daf41437564312136c83c919020c24604f80fe",
-      "size": 186931,
+      "sha1": "20ec1da531b7d792c76eb814f940f7d1461a648b",
+      "size": 187015,
       "mode": "replace",
       "side": "both"
     },
@@ -2210,8 +2210,8 @@
     {
       "path": "config/ftbquests/quests/chapters/exploration.snbt",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/config--ftbquests--quests--chapters--exploration.snbt",
-      "sha1": "a1d3e5bb74c1bfb38adfa8c5458c6425f79e8459",
-      "size": 4149,
+      "sha1": "15630b6b29e27ba8cecb6eb5b5cabd199168db86",
+      "size": 4152,
       "mode": "replace",
       "side": "both"
     },
@@ -2290,8 +2290,8 @@
     {
       "path": "config/ftbquests/quests/chapters/welcome.snbt",
       "url": "https://raw.githubusercontent.com/Krhymes-repo/Funk-Zone-Updates/main/files/v1.3.0/config--ftbquests--quests--chapters--welcome.snbt",
-      "sha1": "00c19c6e8c19d5fe85db67047d5557aa734c7d94",
-      "size": 4640,
+      "sha1": "84de4bf1abc2008bbb5d62ae618b415a0d300b09",
+      "size": 4642,
       "mode": "replace",
       "side": "both"
     },
@@ -3062,6 +3062,7 @@
     "mods/villagesbeyond-1.0.0-for-neoforge-1.21.1.jar",
     "mods/funkfrontier-1.99.308.jar",
     "mods/funkfrontier-1.99.322.jar",
-    "mods/funkfrontier-1.99.326.jar"
+    "mods/funkfrontier-1.99.326.jar",
+    "mods/funkfrontier-1.99.329.jar"
   ]
 }

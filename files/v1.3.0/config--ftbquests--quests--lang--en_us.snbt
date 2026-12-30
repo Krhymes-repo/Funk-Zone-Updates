@@ -2244,7 +2244,7 @@
 	]
 	quest.3F3AA947F595FE70.title: "Apricorn Magnate"
 	quest.3F79AE197F2061D5.quest_desc: [
-		"Gadgeteer Gus's garage upstairs in the hub sells bikes and toys: the Hover Stick, Grind Board, Pogo Stick and more. Every gadget can also be crafted."
+		"Gadgeteer Gus's garage upstairs in the Nexus sells bikes and toys: the Hover Stick, Grind Board, Pogo Stick and more. Every gadget can also be crafted."
 	]
 	quest.3F79AE197F2061D5.title: "Gadget Garage"
 	quest.3FD026E036813FD3.quest_desc: [
@@ -2636,7 +2636,7 @@
 		"You are able to make bigger trains but you may have collisions with other trains and obstacles."
 	]
 	quest.4919D5AF64D0B300.quest_desc: [
-		"Pay the fee to Warden Hale at the Safari gate, on the west wall of the mall's Adventure Hall, take your Safari Balls and catch what you can. No battles in there, and the square moves every morning at 5 AM."
+		"Pay the fee to Warden Hale at the Safari gate in the Nexus, take your Safari Balls and catch what you can. No battles in there, and the square moves every morning at 5 AM."
 	]
 	quest.4919D5AF64D0B300.title: "The Safari Zone"
 	quest.4951464B9C0BFED0.quest_desc: [
@@ -3109,7 +3109,7 @@
 	]
 	quest.56004A1EB32622CB.title: "&cPyromancer's Set"
 	quest.5601ED844635FB54.quest_desc: [
-		"The &cProving Grounds&r are five combat Trials. Their gates are in the Citadel, a dark fortress with its own gate in the hub. Bring your own gear, run a Trial with friends and spend Valor Marks in the Citadel's shops. Grow stronger on the Combat tree of the &6Skill Web&r."
+		"The &cProving Grounds&r are five combat Trials. Their gates are in the Citadel, a dark fortress with its own gate in the Nexus. Bring your own gear, run a Trial with friends and spend Valor Marks in the Citadel's shops. Grow stronger on the Combat tree of the &6Skill Web&r."
 	]
 	quest.5601ED844635FB54.title: "The Proving Grounds"
 	quest.5645ED6BE48F2B05.title: "Holystone"
@@ -3735,9 +3735,9 @@
 	]
 	quest.68EEA4E50B8B1841.title: "Flame Lizard"
 	quest.694C3BBE8F3A59FE.quest_desc: [
-		"The &bhub&r is the colosseum you start in. The shops, the Pokémon Center, the Ranger Station, the Purification Center and the games stand round its plaza, with a gate to every world. The portal in any town brings you back here."
+		"The &bNexus&r is the colosseum you start in. The shops, the Pokémon Center, the Ranger Station, the Purification Center and the games stand round its plaza, with a gate to every world. The arch in Pallet Town brings you back here."
 	]
-	quest.694C3BBE8F3A59FE.title: "The Hub"
+	quest.694C3BBE8F3A59FE.title: "The Nexus"
 	quest.69569B971D8224E2.quest_desc: [
 		"Prove your dominance!"
 		""
@@ -4274,9 +4274,9 @@
 	quest.76F5A66FB2A994A1.quest_subtitle: "*Unlocked by completing the &b&o&nWelcome to PneumaticCraft&r quest*"
 	quest.76F5A66FB2A994A1.title: "Welcome to &eApplied Energistics 2"
 	quest.76FA6C8842045820.quest_desc: [
-		"Defeat the Ender Dragon."
+		"There is no dragon to fight in this End. Go through a small End gateway to the outer islands and bring back a chorus fruit."
 	]
-	quest.76FA6C8842045820.title: "Dragon Slayer"
+	quest.76FA6C8842045820.title: "The Outer Islands"
 	quest.7701B02CB61C7927.quest_desc: [
 		"The Mechanical Roller can be used on Contraptions to clear and pave a path."
 	]
@@ -4414,7 +4414,7 @@
 		"Train Stations are used to create, disassemble, and guide Trains."
 	]
 	quest.7B5C85B3345AEFA1.quest_desc: [
-		"Every trainer needs a partner. Pick your starter from the tables in Professor Cedar's lab, in Pallet Town. Take the Kanto gate in the hub."
+		"Every trainer needs a partner. Pick your starter from the tables in Professor Cedar's lab, in Pallet Town. Take the Kanto gate in the Nexus."
 		""
 		"Stuck? Ask an admin."
 	]
@@ -4542,7 +4542,7 @@
 		"&n&5Andesite Tunnels&r&r can also be used to separate single items from passing stacks to side outputs."
 	]
 	quest.7EE66F9233129D82.quest_desc: [
-		"Find a stronghold, fill the portal and face the dragon."
+		"Find a stronghold, fill the portal and step into the End."
 	]
 	quest.7EE66F9233129D82.title: "The End"
 	quest.7EF0C6DB23F3E3E5.quest_desc: [
@@ -4621,7 +4621,7 @@
 	]
 	quest.7FB4C254337B9599.title: "Ocean Battler"
 	quest.7FDC3D164A882421.quest_desc: [
-		"&ePallet Town&r is your first stop in Kanto: Professor Cedar's lab, a Pokémon Center, a small Mart and the portal back to the hub."
+		"&ePallet Town&r is your first stop in Kanto: Professor Cedar's lab, a Pokémon Center, a small Mart and the arch back to the Nexus."
 		""
 		"Eight gym towns lie out in Kanto, from Pewter City to Viridian City. Beat a town's gym and the next one opens."
 	]
@@ -4704,7 +4704,7 @@
 	task.6F5203C947069C34.title: "Visit Mushroom Island"
 	task.6FB58202C316C71E.title: "Find and enter the Bronze Dungeon"
 	task.71A2FD238EF47BBC.title: "Craft a Hopper Upgrade"
-	task.7947DDD166B78AC9.title: "Visit the hub"
+	task.7947DDD166B78AC9.title: "Visit the Nexus"
 	task.7AA6FD94BE8ACD31.title: "Becoming A Master Chef"
 	task.7BF8AEB5EE9528FA.title: "Ultimate Explorer"
 	task.7EFB8C2375583C01.title: "Visit Mountain"

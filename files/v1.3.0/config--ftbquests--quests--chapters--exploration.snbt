@@ -137,7 +137,7 @@
 		{
 			dependencies: ["7EE66F9233129D82"]
 			icon: {
-				id: "minecraft:dragon_head"
+				id: "minecraft:chorus_fruit"
 			}
 			id: "76FA6C8842045820"
 			rewards: [{
@@ -147,10 +147,9 @@
 			}]
 			shape: "gear"
 			tasks: [{
-				entity: "minecraft:ender_dragon"
 				id: "6F99F8C87300CD85"
-				type: "kill"
-				value: 1L
+				item: { count: 1, id: "minecraft:chorus_fruit" }
+				type: "item"
 			}]
 			x: -2.0d
 			y: 5.0d

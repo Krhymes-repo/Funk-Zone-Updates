@@ -109,14 +109,14 @@
 				id: "29A13B2872246C71"
 				ignore_dimension: false
 				position: [I;
-					20
-					70
-					-1172
+					403
+					56
+					-1001
 				]
 				size: [I;
-					78
-					32
-					92
+					98
+					47
+					106
 				]
 				type: "location"
 			}]
